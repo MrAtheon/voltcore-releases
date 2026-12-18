@@ -1,0 +1,11 @@
+{
+  "version": "1.2",
+  "date": "2026-12-18",
+  "notes": "Neu in 1.2:\n• Updates direkt in der App\n• PC einrichten, PC-Check, Spielprofile, Verlauf mit Rückgängig\n• Gaming › Grafikkarte: Powerlimit, Takt, Lüfter und Lüfterkurve\n• Modi per Zahnrad bearbeiten (CPU, GPU, Übertakten)\n• Stuttometer: Zielspiel merken, Start-/Endton, Vorher/Nachher\n• Hardware-Fenster mit Bildschirm und BIOS\n• Edge lässt sich unter Apps entfernen",
+  "files": {
+    "NET11": {
+      "name": "Voltcore-1.2-NET11.zip",
+      "size": 3818485
+    }
+  }
+}
