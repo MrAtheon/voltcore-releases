@@ -1,12 +1,12 @@
 {
-  "version": "1.6.5",
+  "version": "1.6.5.1",
   "date": "2026-12-26",
-  "notes": "New in 1.6.5:\n• Start page: \"Hide …\" now lists every button, tile and field on its own\n• Start page: PC details at the top right hide and show right away (did not work in 1.6.4)\n• Start page: all buttons share the same look\n• Explanations: hover over single switches to see what they do, benefit, downside and when to use them\n• Lists: new \"When to use\" line, and many WinUtil options show the exact changes when you click the row",
+  "notes": "New in 1.6.5.1:\n• Start page: buttons close up and fill the row when you hide some, so there are no gaps\n• Start page: the hide button is now the eye icon at the top right\n• Hide menu: \"Show all\" / \"Hide all\" for every group",
   "files": {
     "NET11": {
-      "name": "Voltcore-1.6.5-NET11.zip",
-      "size": 7355051,
-      "sha256": "f2abe0c732302e9bfca769c3d8cf826bb66057bfd85aab01cd2c10868de5b482"
+      "name": "Voltcore-1.6.5.1-NET11.zip",
+      "size": 7358906,
+      "sha256": "34b341c575cc8cee2b3fe58a2a90e11f9f8ac58c2de315fca89296a219dc32f5"
     }
   }
 }
