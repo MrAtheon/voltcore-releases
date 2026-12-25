@@ -1,12 +1,12 @@
 {
-  "version": "1.6.4",
-  "date": "2026-12-25",
-  "notes": "New in 1.6.4:\n• Start page: all buttons share one size and one spacing, and the new \"Hide …\" button lets you hide parts of the page or everything\n• Apps: tiles show the installed and the new version, with \"Update all\" and a filter for apps with updates\n• Undo: a button at the bottom right takes back your last setting change\n• History: app updates are listed with old and new version, and single entries can be undone\n• Menus: improved opening and closing with fast clicks",
+  "version": "1.6.5",
+  "date": "2026-12-26",
+  "notes": "New in 1.6.5:\n• Start page: \"Hide …\" now lists every button, tile and field on its own\n• Start page: PC details at the top right hide and show right away (did not work in 1.6.4)\n• Start page: all buttons share the same look\n• Explanations: hover over single switches to see what they do, benefit, downside and when to use them\n• Lists: new \"When to use\" line, and many WinUtil options show the exact changes when you click the row",
   "files": {
     "NET11": {
-      "name": "Voltcore-1.6.4-NET11.zip",
-      "size": 7302815,
-      "sha256": "5b12c77ff3185f56d2a61105b27f2b36ef51f6311ed579acdccbf5b22f6e8b5e"
+      "name": "Voltcore-1.6.5-NET11.zip",
+      "size": 7355051,
+      "sha256": "f2abe0c732302e9bfca769c3d8cf826bb66057bfd85aab01cd2c10868de5b482"
     }
   }
 }
