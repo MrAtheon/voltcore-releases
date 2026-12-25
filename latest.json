@@ -1,11 +1,12 @@
 {
-  "version": "1.2",
-  "date": "2026-12-18",
-  "notes": "Neu in 1.2:\n• Updates direkt in der App\n• PC einrichten, PC-Check, Spielprofile, Verlauf mit Rückgängig\n• Gaming › Grafikkarte: Powerlimit, Takt, Lüfter und Lüfterkurve\n• Modi per Zahnrad bearbeiten (CPU, GPU, Übertakten)\n• Stuttometer: Zielspiel merken, Start-/Endton, Vorher/Nachher\n• Hardware-Fenster mit Bildschirm und BIOS\n• Edge lässt sich unter Apps entfernen",
+  "version": "1.5",
+  "date": "2026-12-25",
+  "notes": "New in 1.5:\n• Game reports: FPS, 1% lows, stutters, temperatures and play time after each game\n• DLSS: shows the version and preset that really run, with a live line in game\n• PC changes: tells you about new startup entries and new programs\n• Startup page also lists tasks, services, Store apps and leftovers\n• New Clean design, faster search, drivers page and live history\n• Many fixes, including a memory leak after changing the design",
   "files": {
     "NET11": {
-      "name": "Voltcore-1.2-NET11.zip",
-      "size": 3818485
+      "name": "Voltcore-1.5-NET11.zip",
+      "size": 6579386,
+      "sha256": "e9b1bed6a49ec4c7e738dfe7bac1d7c8f8b93683d559c71b3f951705040e4600"
     }
   }
 }
