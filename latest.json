@@ -1,12 +1,12 @@
 {
-  "version": "1.6.5.1",
+  "version": "1.6.5.2",
   "date": "2026-12-26",
-  "notes": "New in 1.6.5.1:\n• Start page: buttons close up and fill the row when you hide some, so there are no gaps\n• Start page: the hide button is now the eye icon at the top right\n• Hide menu: \"Show all\" / \"Hide all\" for every group",
+  "notes": "New in 1.6.5.2:\n• Buttons with only an icon (such as the eye at the top right) now show it exactly in the middle",
   "files": {
     "NET11": {
-      "name": "Voltcore-1.6.5.1-NET11.zip",
-      "size": 7358906,
-      "sha256": "34b341c575cc8cee2b3fe58a2a90e11f9f8ac58c2de315fca89296a219dc32f5"
+      "name": "Voltcore-1.6.5.2-NET11.zip",
+      "size": 7359138,
+      "sha256": "6b912a673af9e938492a64b5c7dcb5dfd1f0d2f28cbd02119cb6661a1156fef3"
     }
   }
 }
