@@ -1,12 +1,12 @@
 {
-  "version": "1.6.2",
+  "version": "1.6.3",
   "date": "2026-12-25",
-  "notes": "New in 1.6.2:\n• Installed apps are detected directly from Windows, much faster and more complete. Windows apps are detected automatically\n• Spotify added to the app list\n• NVIDIA drivers show the same version as the NVIDIA app, with the right date. The real graphics card comes first\n• Every option now explains what it does, its benefit and its downside. Click a row for more\n• Tidier pages: one toolbar per list, rarely used functions are under \"More …\"\n• The window content now scales live while you resize it\n• Messages at the bottom close by themselves, adjustable in Settings › Appearance\n• New: Smart App Control status, \"Install all\" for sensor add-ons, more confirmations before deleting\n• Fixed: GPU scheduling (HAGS) detection, CPU temperature after installing the sensor driver, cut-off texts and oversized windows",
+  "notes": "New in 1.6.3:\n• Menus: a second click on the same button now closes the menu instead of opening it again",
   "files": {
     "NET11": {
-      "name": "Voltcore-1.6.2-NET11.zip",
-      "size": 7269988,
-      "sha256": "81aa6e76d44da5d938f2c7f429a17b88c578c540dad8519bab0da91a061f9934"
+      "name": "Voltcore-1.6.3-NET11.zip",
+      "size": 7271712,
+      "sha256": "ca6ce6e912db356279fa74f4a09bce3e5d3a81904a4c9406cc121023eb9c897e"
     }
   }
 }
