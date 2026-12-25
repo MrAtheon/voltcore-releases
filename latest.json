@@ -1,12 +1,12 @@
 {
-  "version": "1.5",
+  "version": "1.6",
   "date": "2026-12-25",
-  "notes": "New in 1.5:\n• Game reports: FPS, 1% lows, stutters, temperatures and play time after each game\n• DLSS: shows the version and preset that really run, with a live line in game\n• PC changes: tells you about new startup entries and new programs\n• Startup page also lists tasks, services, Store apps and leftovers\n• New Clean design, faster search, drivers page and live history\n• Many fixes, including a memory leak after changing the design",
+  "notes": "New in 1.6:\n• Many fixes after a full code review: backups, undo, cleaning, drivers and display settings\n• Clearer messages: Voltcore says when something did not work and why\n• Hotkeys react more reliably, dialogs scroll on small screens\n• Risky switches were removed or made safer\n• Stuttometer 0.16.2 included",
   "files": {
     "NET11": {
-      "name": "Voltcore-1.5-NET11.zip",
-      "size": 6579386,
-      "sha256": "e9b1bed6a49ec4c7e738dfe7bac1d7c8f8b93683d559c71b3f951705040e4600"
+      "name": "Voltcore-1.6-NET11.zip",
+      "size": 7175823,
+      "sha256": "0a5e96113691e058e0c49591499880d7374d43e3a2d002a00e6c6c16b346afd8"
     }
   }
 }
