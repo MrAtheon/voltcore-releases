@@ -1,12 +1,12 @@
 {
-  "version": "1.6",
+  "version": "1.6.1",
   "date": "2026-12-25",
-  "notes": "New in 1.6:\n• Many fixes after a full code review: backups, undo, cleaning, drivers and display settings\n• Clearer messages: Voltcore says when something did not work and why\n• Hotkeys react more reliably, dialogs scroll on small screens\n• Risky switches were removed or made safer\n• Stuttometer 0.16.2 included\n• Updating now closes Voltcore completely, so the new version can be installed",
+  "notes": "New in 1.6.1:\n• Updating works on its own: Voltcore closes, installs the new version and starts again\n• Otherwise the same as 1.6",
   "files": {
     "NET11": {
-      "name": "Voltcore-1.6-NET11.zip",
-      "size": 7176130,
-      "sha256": "48e21d72d70c73ee6659a5df72c8b729d18a59c17fb7704c3b6bc4924fcaedcf"
+      "name": "Voltcore-1.6.1-NET11.zip",
+      "size": 7176138,
+      "sha256": "7bf1bade194a39fb28e68928051af9a656de1d5f309fca742a99c3d9b69c6c32"
     }
   }
 }
