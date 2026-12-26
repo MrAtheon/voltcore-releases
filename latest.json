@@ -1,12 +1,12 @@
 {
-  "version": "1.6.5.3",
+  "version": "1.6.5.4",
   "date": "2026-12-26",
-  "notes": "New in 1.6.5.3:\n• Explanation cards follow the mouse smoothly and no longer flicker when you move down a list",
+  "notes": "New in 1.6.5.4:\n• PC check lists every open recommendation: what changes, what it does and the downside. Untick what should stay\n• Open recommendations are now yellow in the lists, \"Show in the list\" shows only those\n• Limits set in MSI Afterburner, Zotac FireStorm and similar tools are shown and kept until you press Apply\n• All sections start collapsed, with Expand all / Collapse all\n• Widgets: if Windows blocks the switch, Voltcore offers to remove the widgets app or opens the right settings page\n• Edge: a failed removal is reported and the matching Windows page opens\n• The Undo button no longer covers other buttons",
   "files": {
     "NET11": {
-      "name": "Voltcore-1.6.5.3-NET11.zip",
-      "size": 7360863,
-      "sha256": "32467204ff91e2041d2fca220717af3b62bb65121fba9e359174e7bdeb61fead"
+      "name": "Voltcore-1.6.5.4-NET11.zip",
+      "size": 7414812,
+      "sha256": "a160a211f6ad723a0472bb7049fbeceb115a53b422816d522b91b08f97c04a21"
     }
   }
 }
