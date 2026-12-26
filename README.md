@@ -3,4 +3,4 @@
 Finished builds of Voltcore (PC Optimizer & Debloater by Atheon).
 Voltcore reads `latest.json`, checks its signature and downloads the matching ZIP from here.
 
-Current version: **1.6.5.7** · [Voltcore-1.6.5.7-NET11.zip](Voltcore-1.6.5.7-NET11.zip)
+Current version: **1.6.5.8** · [Voltcore-1.6.5.8-NET11.zip](Voltcore-1.6.5.8-NET11.zip)

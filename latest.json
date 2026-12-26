@@ -1,12 +1,12 @@
 {
-  "version": "1.6.5.7",
+  "version": "1.6.5.8",
   "date": "2026-12-26",
-  "notes": "New in 1.6.5.7:\n• The Undo button no longer covers the shutdown timer on the start page\n• No more cut-off text: long titles, the PC check and the history wrap, checked in all designs and both languages\n• Hints now appear as cards in the Voltcore style instead of yellow Windows tooltips\n• Program descriptions in German for all programs and Windows apps when Voltcore runs in German\n• Fixed: the window for removing Windows apps was titled \"Remove Voltcore\"\n• Fixed: German text in English setting details, dates in the wrong format\n• Berserker design: decoration no longer covers numbers and text\n• PC check: the button on the start page shows the same number as the window\n• Timer resolution: the description now says when it reaches games",
+  "notes": "New in 1.6.5.8:\n• All lists start collapsed. To keep them the way you left them, turn on \"Keep lists as I left them\" under Settings › Appearance or in the View menu\n• Change messages and the Undo button have their own row at the bottom and no longer cover settings (the window is slightly taller)\n• Every setting shows a short explanation below its name (View › Compact hides it)\n• A green ring marks open recommendations, groups show how many settings are as recommended\n• Clearer names for the WinUtil entries\n• More explanations on hover, for example for the modes and on the laptop page\n• Utilities page tidied up; Game Mode and mouse acceleration are now only under Gaming\n• Advanced Stuttometer options are folded away\n• \"Set up PC\" is highlighted until you have done it once",
   "files": {
     "NET11": {
-      "name": "Voltcore-1.6.5.7-NET11.zip",
-      "size": 7533569,
-      "sha256": "139165c1294db282c26dc67de6ae6d30f44c9188767fbfce3c6bcd7c1aea6aa7"
+      "name": "Voltcore-1.6.5.8-NET11.zip",
+      "size": 7552077,
+      "sha256": "c6980974fb3b5c05e43b72f4070f0204cf7d2eb5f1a03a78a20bff494c6d48e6"
     }
   }
 }
