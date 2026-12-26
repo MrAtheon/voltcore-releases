@@ -1,12 +1,368 @@
 {
-  "version": "1.6.5.11",
-  "date": "2026-12-27",
-  "notes": "New in 1.6.5.11:\n• Game profiles: \"High\" priority works again for all games, including those with anti-cheat. It is the same setting as in Task Manager and only applies where you turn it on",
-  "files": {
-    "NET11": {
-      "name": "Voltcore-1.6.5.11-NET11.zip",
-      "size": 7580618,
-      "sha256": "aeae0fa8cde1b1f3419ab3af4df6cd0b4bab0c0fb317206404a9ddf60994dbc3"
-    }
+ "version": "1.6.5.12",
+ "date": "2026-12-27",
+ "notes": "New in 1.6.5.12:\n• New update log: see when every version was released and what changed, also for old versions. Click the version at the bottom left, then \"Update log\"\n• Shows which version is installed, since when, and which ones are new for you\n• The update window tells you when an update also brings changes from versions you skipped",
+ "files": {
+  "NET11": {
+   "name": "Voltcore-1.6.5.12-NET11.zip",
+   "size": 7599511,
+   "sha256": "8ff4d5b267200c1e3a0a6f83d8a6a366f9c2024d7bac39bcadd3c52a357c1b2d"
   }
+ },
+ "history": [
+  {
+   "version": "1.6.5.12",
+   "time": "2026-12-27T00:42:17+01:00",
+   "en": [
+    "New update log: see when every version was released and what changed, also for old versions. Click the version at the bottom left, then \"Update log\"",
+    "Shows which version is installed, since when, and which ones are new for you",
+    "The update window tells you when an update also brings changes from versions you skipped"
+   ],
+   "de": [
+    "Neuer Update-Verlauf: Du siehst, wann jede Version erschien und was sich geändert hat, auch bei alten. Klick unten links auf die Version, dann „Update-Verlauf“",
+    "Zeigt, welche Version installiert ist, seit wann, und welche für dich neu sind",
+    "Das Update-Fenster sagt, wenn ein Update auch Änderungen aus übersprungenen Versionen mitbringt"
+   ]
+  },
+  {
+   "version": "1.6.5.11",
+   "time": "2026-12-27T00:17:53+01:00",
+   "en": [
+    "Game profiles: \"High\" priority works again for all games, including those with anti-cheat. It is the same setting as in Task Manager and only applies where you turn it on"
+   ],
+   "de": [
+    "Spielprofile: Priorität „Hoch“ wirkt wieder bei allen Spielen, auch mit Anti-Cheat. Dasselbe wie im Task-Manager, nur wo du es einschaltest"
+   ]
+  },
+  {
+   "version": "1.6.5.10",
+   "time": "2026-12-27T00:07:45+01:00",
+   "en": [
+    "Own measurement: Ctrl + Alt + S starts and stops it at any time, even in the middle of a match, while the automatic report keeps running",
+    "Set how long it runs (30 seconds to 60 minutes) and a start delay under Game reports › Recording settings",
+    "Menus, lobbies and long inventory time are now also recognized by the visible mouse pointer and not counted",
+    "\"Leave out menus\" can be turned off to measure the whole session",
+    "Safer with anti-cheat: Voltcore no longer changes the priority of games protected by BattlEye, Easy Anti-Cheat and others"
+   ],
+   "de": [
+    "Eigene Messung: Strg + Alt + S startet und beendet sie jederzeit, auch mitten im Match, der automatische Bericht läuft weiter",
+    "Dauer (30 Sekunden bis 60 Minuten) und Startverzögerung unter Spielberichte › Aufzeichnung einstellen",
+    "Menüs, Lobby und lange Inventarzeiten werden auch am sichtbaren Mauszeiger erkannt und zählen nicht",
+    "„Menüs weglassen“ lässt sich ausschalten, um die ganze Sitzung zu messen",
+    "Sicherer mit Anti-Cheat: Voltcore ändert die Priorität geschützter Spiele nicht mehr"
+   ]
+  },
+  {
+   "version": "1.6.5.9",
+   "time": "2026-12-26T22:49:15+01:00",
+   "en": [
+    "Game reports: launchers (BSG, Epic, Battle.net, Riot, EA, Ubisoft and others) no longer count as the game",
+    "If an unknown launcher was detected first, Voltcore switches to the real game once it is in front in fullscreen",
+    "Game reports: menus with a fixed frame rate, such as the Tarkov lobby at 120 FPS, no longer distort FPS, stutters, temperatures and load",
+    "The report shows how much menu time was left out and marks it grey in the graph",
+    "Smart Auto no longer mistakes a launcher in fullscreen for a game"
+   ],
+   "de": [
+    "Spielberichte: Launcher (BSG, Epic, Battle.net, Riot, EA, Ubisoft und andere) zählen nicht mehr als Spiel",
+    "Wurde zuerst ein unbekannter Launcher erkannt, wechselt Voltcore zum Spiel, sobald es im Vollbild vorne ist",
+    "Spielberichte: Menüs mit fester Bildrate, wie die Tarkov-Lobby mit 120 FPS, verfälschen die Werte nicht mehr",
+    "Der Bericht zeigt, wie viel Menüzeit fehlt, und markiert sie grau in der Kurve",
+    "Smart Auto hält einen Launcher im Vollbild nicht mehr für ein Spiel"
+   ]
+  },
+  {
+   "version": "1.6.5.8",
+   "time": "2026-12-26T16:01:31+01:00",
+   "en": [
+    "All lists start collapsed. To keep them the way you left them, turn on \"Keep lists as I left them\" under Settings › Appearance or in the View menu",
+    "Change messages and the Undo button have their own row at the bottom and no longer cover settings (the window is slightly taller)",
+    "Every setting shows a short explanation below its name (View › Compact hides it)",
+    "A green ring marks open recommendations, groups show how many settings are as recommended",
+    "Clearer names for the WinUtil entries",
+    "More explanations on hover, for example for the modes and on the laptop page",
+    "Utilities page tidied up; Game Mode and mouse acceleration are now only under Gaming",
+    "Advanced Stuttometer options are folded away",
+    "\"Set up PC\" is highlighted until you have done it once"
+   ],
+   "de": [
+    "Alle Listen starten zugeklappt. „Listen so lassen, wie ich sie verlasse“ unter Einstellungen › Darstellung oder im Menü Ansicht merkt sich den Stand",
+    "Meldungen und Rückgängig haben unten eine eigene Reihe und verdecken keine Einstellungen mehr (Fenster etwas höher)",
+    "Unter jeder Einstellung steht eine kurze Erklärung (Ansicht › Kompakt blendet sie aus)",
+    "Ein grüner Ring markiert offene Empfehlungen, Gruppen zeigen, wie viele Einstellungen wie empfohlen sind",
+    "Klarere Namen für die WinUtil-Einträge",
+    "Mehr Erklärungen beim Draufzeigen, z. B. bei den Modi und auf der Laptop-Seite",
+    "Werkzeuge aufgeräumt, Spielmodus und Mausbeschleunigung nur noch unter Gaming",
+    "Erweiterte Stuttometer-Optionen sind eingeklappt",
+    "„PC einrichten“ ist hervorgehoben, bis du es einmal gemacht hast"
+   ]
+  },
+  {
+   "version": "1.6.5.7",
+   "time": "2026-12-26T15:19:03+01:00",
+   "en": [
+    "The Undo button no longer covers the shutdown timer on the start page",
+    "No more cut-off text: long titles, the PC check and the history wrap, checked in all designs and both languages",
+    "Hints now appear as cards in the Voltcore style instead of yellow Windows tooltips",
+    "Program descriptions in German for all programs and Windows apps when Voltcore runs in German",
+    "Fixed: the window for removing Windows apps was titled \"Remove Voltcore\"",
+    "Fixed: German text in English setting details, dates in the wrong format",
+    "Berserker design: decoration no longer covers numbers and text",
+    "PC check: the button on the start page shows the same number as the window",
+    "Timer resolution: the description now says when it reaches games"
+   ],
+   "de": [
+    "Der Rückgängig-Knopf verdeckt den Abschalt-Timer auf der Startseite nicht mehr",
+    "Kein abgeschnittener Text mehr: lange Titel, PC-Check und Verlauf brechen um, geprüft in allen Designs und beiden Sprachen",
+    "Hinweise erscheinen als Karten im Voltcore-Stil statt als gelbe Windows-Tooltips",
+    "Deutsche Beschreibungen für alle Programme und Windows-Apps",
+    "Behoben: Das Fenster zum Entfernen von Windows-Apps hieß „Voltcore entfernen“",
+    "Behoben: deutscher Text in englischen Details, Datum im falschen Format",
+    "Berserker: Verzierungen verdecken keine Zahlen und Texte mehr",
+    "PC-Check: Knopf auf der Startseite zeigt dieselbe Zahl wie das Fenster",
+    "Timer-Auflösung: Die Beschreibung sagt, wann sie bei Spielen ankommt"
+   ]
+  },
+  {
+   "version": "1.6.5.6",
+   "time": "2026-12-26T12:59:46+01:00",
+   "en": [
+    "Undo for every Voltcore setting: a button at the bottom right after each change, plus an entry in the change history",
+    "Undo also for startup entries, resolution, refresh rate, HDR, color profile, pointer speed, DNS, AMD values, laptop sliders and the graphics card per app",
+    "First-time setup shows all programs with search, programming languages, explanations on hover and a list of what will change",
+    "\"Install all add-ons\" in the first-time setup and in the PC check",
+    "Settings page: switch between tabs and everything at once in every design",
+    "\"Deactivate All Keyboard Shortcuts\" in the shortcuts window, only for Voltcore",
+    "If a setting could not be set, the message names it and a click leads to it; the log shows it in color with an error code",
+    "Voltcore updates appear in the history as old version → new version"
+   ],
+   "de": [
+    "Rückgängig für jede Voltcore-Einstellung: Knopf unten rechts nach jeder Änderung und ein Eintrag im Verlauf",
+    "Rückgängig auch für Autostart, Auflösung, Hz, HDR, Farbprofil, Zeigergeschwindigkeit, DNS, AMD-Werte, Laptop-Regler und Grafikkarte je App",
+    "PC einrichten zeigt alle Programme mit Suche, Programmiersprachen, Erklärungen und eine Liste der Änderungen",
+    "„Alle Zusätze installieren“ beim Einrichten und im PC-Check",
+    "Einstellungen: in jedem Design zwischen Reitern und allem auf einmal wechseln",
+    "„Alle Tastenkürzel ausschalten“ im Kürzel-Fenster, nur für Voltcore",
+    "Ließ sich etwas nicht setzen, nennt die Meldung es beim Namen und ein Klick führt hin. Das Protokoll zeigt es farbig mit Fehlercode",
+    "Voltcore-Updates stehen im Verlauf als alte → neue Version"
+   ]
+  },
+  {
+   "version": "1.6.5.5",
+   "time": "2026-12-26T11:46:39+01:00",
+   "en": [
+    "Fixed a leak: helper programs started by Voltcore left handles open, which added up when it ran for a long time",
+    "\"Remove Ultimate Performance\" now really removes the plan, including older copies",
+    "Undoing \"Telemetry off\" no longer stops when Microsoft Defender is not running",
+    "Settings that Windows cannot report are no longer queried again on every page change"
+   ],
+   "de": [
+    "Leck behoben: Hilfsprogramme ließen Handles offen, das summierte sich bei langer Laufzeit",
+    "„Ultimative Leistung entfernen“ entfernt den Plan jetzt wirklich, auch ältere Kopien",
+    "„Telemetrie aus“ zurücknehmen bricht nicht mehr ab, wenn Microsoft Defender nicht läuft",
+    "Einstellungen, die Windows nicht melden kann, werden nicht mehr bei jedem Seitenwechsel neu abgefragt"
+   ]
+  },
+  {
+   "version": "1.6.5.4",
+   "time": "2026-12-26T03:04:37+01:00",
+   "en": [
+    "PC check lists every open recommendation: what changes, what it does and the downside. Untick what should stay",
+    "Open recommendations are now yellow in the lists, \"Show in the list\" shows only those",
+    "Limits set in MSI Afterburner, Zotac FireStorm and similar tools are shown and kept until you press Apply",
+    "All sections start collapsed, with Expand all / Collapse all",
+    "Widgets: if Windows blocks the switch, Voltcore offers to remove the widgets app or opens the right settings page",
+    "Edge: a failed removal is reported and the matching Windows page opens",
+    "The Undo button no longer covers other buttons"
+   ],
+   "de": [
+    "PC-Check listet jede offene Empfehlung: was sich ändert, was es bringt und den Nachteil. Häkchen weg = bleibt so",
+    "Offene Empfehlungen sind in den Listen gelb, „In der Liste zeigen“ zeigt nur diese",
+    "Limits aus MSI Afterburner, Zotac FireStorm und Ähnlichem werden angezeigt und bleiben, bis du auf Anwenden drückst",
+    "Alle Bereiche starten zugeklappt, mit „Alle auf“ und „Alle zu“",
+    "Widgets: Sperrt Windows den Schalter, bietet Voltcore das Entfernen der Widgets-App oder die richtige Einstellungsseite an",
+    "Edge: Eine fehlgeschlagene Entfernung wird gemeldet und die passende Windows-Seite geöffnet",
+    "Der Rückgängig-Knopf verdeckt keine anderen Knöpfe mehr"
+   ]
+  },
+  {
+   "version": "1.6.5.3",
+   "time": "2026-12-26T01:47:22+01:00",
+   "en": [
+    "Explanation cards follow the mouse smoothly and no longer flicker when you move down a list"
+   ],
+   "de": [
+    "Erklärungskarten folgen der Maus ruhig und flackern nicht mehr"
+   ]
+  },
+  {
+   "version": "1.6.5.2",
+   "time": "2026-12-26T00:53:33+01:00",
+   "en": [
+    "Buttons with only an icon (such as the eye at the top right) now show it exactly in the middle"
+   ],
+   "de": [
+    "Knöpfe nur mit Symbol (wie das Auge oben rechts) zeigen es genau in der Mitte"
+   ]
+  },
+  {
+   "version": "1.6.5.1",
+   "time": "2026-12-26T00:46:33+01:00",
+   "en": [
+    "Start page: buttons close up and fill the row when you hide some, so there are no gaps",
+    "Start page: the hide button is now the eye icon at the top right",
+    "Hide menu: \"Show all\" / \"Hide all\" for every group"
+   ],
+   "de": [
+    "Startseite: Knöpfe rücken zusammen, wenn du welche ausblendest, ohne Lücken",
+    "Startseite: Ausblenden sitzt jetzt als Auge oben rechts",
+    "Ausblenden-Menü: „Alle zeigen“ und „Alle ausblenden“ je Gruppe"
+   ]
+  },
+  {
+   "version": "1.6.5",
+   "time": "2026-12-26T00:18:54+01:00",
+   "en": [
+    "Start page: \"Hide …\" now lists every button, tile and field on its own",
+    "Start page: PC details at the top right hide and show right away (did not work in 1.6.4)",
+    "Start page: all buttons share the same look",
+    "Explanations: hover over single switches to see what they do, benefit, downside and when to use them",
+    "Lists: new \"When to use\" line, and many WinUtil options show the exact changes when you click the row"
+   ],
+   "de": [
+    "Startseite: „Ausblenden …“ listet jeden Knopf, jede Kachel und jedes Feld einzeln",
+    "Startseite: PC-Angaben oben rechts verschwinden und erscheinen sofort (ging in 1.6.4 nicht)",
+    "Startseite: alle Knöpfe sehen gleich aus",
+    "Erklärungen: Zeig auf einen Schalter und sieh Wirkung, Nutzen, Nachteil und wann er sinnvoll ist",
+    "Listen: neue Zeile „Wann sinnvoll“, viele WinUtil-Optionen zeigen beim Klick die genauen Änderungen"
+   ]
+  },
+  {
+   "version": "1.6.4",
+   "time": "2026-12-25T23:42:23+01:00",
+   "en": [
+    "Start page: all buttons share one size and one spacing, and the new \"Hide …\" button lets you hide parts of the page or everything",
+    "Apps: tiles show the installed and the new version, with \"Update all\" and a filter for apps with updates",
+    "Undo: a button at the bottom right takes back your last setting change",
+    "History: app updates are listed with old and new version, and single entries can be undone",
+    "Menus: improved opening and closing with fast clicks"
+   ],
+   "de": [
+    "Startseite: alle Knöpfe gleich groß mit gleichem Abstand, „Ausblenden …“ versteckt Teile der Seite oder alles",
+    "Apps: Kacheln zeigen installierte und neue Version, dazu „Alle aktualisieren“ und ein Filter für Apps mit Updates",
+    "Rückgängig: Ein Knopf unten rechts nimmt die letzte Änderung zurück",
+    "Verlauf: App-Updates mit alter und neuer Version, einzelne Einträge lassen sich zurücknehmen",
+    "Menüs: öffnen und schließen bei schnellen Klicks besser"
+   ]
+  },
+  {
+   "version": "1.6.3",
+   "time": "2026-12-25T22:37:39+01:00",
+   "en": [
+    "Menus: a second click on the same button now closes the menu instead of opening it again"
+   ],
+   "de": [
+    "Menüs: Ein zweiter Klick auf denselben Knopf schließt das Menü, statt es neu zu öffnen"
+   ]
+  },
+  {
+   "version": "1.6.2",
+   "time": "2026-12-25T22:12:42+01:00",
+   "en": [
+    "Installed apps are detected directly from Windows, much faster and more complete. Windows apps are detected automatically",
+    "Spotify added to the app list",
+    "NVIDIA drivers show the same version as the NVIDIA app, with the right date. The real graphics card comes first",
+    "Every option now explains what it does, its benefit and its downside. Click a row for more",
+    "Tidier pages: one toolbar per list, rarely used functions are under \"More …\"",
+    "The window content now scales live while you resize it",
+    "Messages at the bottom close by themselves, adjustable in Settings › Appearance",
+    "New: Smart App Control status, \"Install all\" for sensor add-ons, more confirmations before deleting",
+    "Fixed: GPU scheduling (HAGS) detection, CPU temperature after installing the sensor driver, cut-off texts and oversized windows"
+   ],
+   "de": [
+    "Installierte Programme werden direkt aus Windows erkannt, viel schneller und vollständiger. Windows-Apps automatisch",
+    "Spotify in der App-Liste",
+    "NVIDIA-Treiber mit derselben Version wie in der NVIDIA App und richtigem Datum. Die echte Grafikkarte steht vorn",
+    "Jede Option erklärt, was sie macht, was sie bringt und welchen Nachteil sie hat. Klick auf die Zeile zeigt mehr",
+    "Aufgeräumte Seiten: eine Leiste je Liste, Seltenes unter „Mehr …“",
+    "Der Fensterinhalt wächst beim Ziehen live mit",
+    "Meldungen unten schließen von allein, einstellbar unter Einstellungen › Darstellung",
+    "Neu: Stand von Smart App Control, „Alle installieren“ für Sensor-Zusätze, mehr Rückfragen vor dem Löschen",
+    "Behoben: Erkennung der GPU-Planung (HAGS), CPU-Temperatur nach der Treiberinstallation, abgeschnittene Texte und zu große Fenster"
+   ]
+  },
+  {
+   "version": "1.6.1",
+   "time": "2026-12-25T20:10:03+01:00",
+   "en": [
+    "Updating works on its own: Voltcore closes, installs the new version and starts again",
+    "Otherwise the same as 1.6"
+   ],
+   "de": [
+    "Updates laufen von allein: Voltcore schließt sich, installiert die neue Version und startet wieder",
+    "Sonst wie 1.6"
+   ]
+  },
+  {
+   "version": "1.6",
+   "time": "2026-12-25T19:48:35+01:00",
+   "en": [
+    "Many fixes after a full code review: backups, undo, cleaning, drivers and display settings",
+    "Clearer messages: Voltcore says when something did not work and why",
+    "Hotkeys react more reliably, dialogs scroll on small screens",
+    "Risky switches were removed or made safer",
+    "Stuttometer 0.16.2 included",
+    "Updating now closes Voltcore completely, so the new version can be installed"
+   ],
+   "de": [
+    "Viele Korrekturen nach einer kompletten Prüfung: Sicherungen, Rückgängig, Aufräumen, Treiber und Bildschirm",
+    "Klarere Meldungen: Voltcore sagt, wenn etwas nicht geklappt hat und warum",
+    "Tastenkürzel reagieren zuverlässiger, Fenster scrollen auf kleinen Bildschirmen",
+    "Riskante Schalter entfernt oder sicherer gemacht",
+    "Stuttometer 0.16.2 enthalten",
+    "Beim Updaten schließt sich Voltcore jetzt ganz, damit die neue Version installiert werden kann"
+   ]
+  },
+  {
+   "version": "1.5",
+   "time": "2026-12-25T12:55:10+01:00",
+   "en": [
+    "Game reports: FPS, 1% lows, stutters, temperatures and play time after each game",
+    "DLSS: shows the version and preset that really run, with a live line in game",
+    "PC changes: tells you about new startup entries and new programs",
+    "Startup page also lists tasks, services, Store apps and leftovers",
+    "New Clean design, faster search, drivers page and live history",
+    "Many fixes, including a memory leak after changing the design"
+   ],
+   "de": [
+    "Spielberichte: FPS, 1 % Low, Ruckler, Temperaturen und Spielzeit nach jedem Spiel",
+    "DLSS: zeigt die Version und das Preset, die wirklich laufen, auch als Zeile im Spiel",
+    "Änderungen am PC: meldet neue Autostart-Einträge und neue Programme",
+    "Autostart zeigt auch Aufgaben, Dienste, Store-Apps und Reste",
+    "Neues Design Clean, schnellere Suche, Treiberseite und Live-Verlauf",
+    "Viele Korrekturen, darunter ein Speicherleck nach dem Designwechsel"
+   ]
+  },
+  {
+   "version": "1.2",
+   "time": "2026-12-18T21:16:01+01:00",
+   "en": [
+    "Updates inside the app",
+    "Set up PC, PC check, game profiles, history with undo",
+    "Gaming › Graphics card: power limit, clocks, fans and fan curve",
+    "Edit modes with the gear icon (CPU, GPU, overclocking)",
+    "Stuttometer: remembers the target game, start and end sound, before/after",
+    "Hardware window with display and BIOS",
+    "Edge can be removed under Apps"
+   ],
+   "de": [
+    "Updates direkt in der App",
+    "PC einrichten, PC-Check, Spielprofile, Verlauf mit Rückgängig",
+    "Gaming › Grafikkarte: Powerlimit, Takt, Lüfter und Lüfterkurve",
+    "Modi per Zahnrad bearbeiten (CPU, GPU, Übertakten)",
+    "Stuttometer: Zielspiel merken, Start-/Endton, Vorher/Nachher",
+    "Hardware-Fenster mit Bildschirm und BIOS",
+    "Edge lässt sich unter Apps entfernen"
+   ]
+  }
+ ]
 }
