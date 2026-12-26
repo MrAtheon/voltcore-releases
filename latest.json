@@ -1,12 +1,12 @@
 {
-  "version": "1.6.5.9",
-  "date": "2026-12-26",
-  "notes": "New in 1.6.5.9:\n• Game reports: launchers (BSG, Epic, Battle.net, Riot, EA, Ubisoft and others) no longer count as the game\n• If an unknown launcher was detected first, Voltcore switches to the real game once it is in front in fullscreen\n• Game reports: menus with a fixed frame rate, such as the Tarkov lobby at 120 FPS, no longer distort FPS, stutters, temperatures and load\n• The report shows how much menu time was left out and marks it grey in the graph\n• Smart Auto no longer mistakes a launcher in fullscreen for a game",
+  "version": "1.6.5.10",
+  "date": "2026-12-27",
+  "notes": "New in 1.6.5.10:\n• Own measurement: Ctrl + Alt + S starts and stops it at any time, even in the middle of a match, while the automatic report keeps running\n• Set how long it runs (30 seconds to 60 minutes) and a start delay under Game reports › Recording settings\n• Menus, lobbies and long inventory time are now also recognized by the visible mouse pointer and not counted\n• \"Leave out menus\" can be turned off to measure the whole session\n• Safer with anti-cheat: Voltcore no longer changes the priority of games protected by BattlEye, Easy Anti-Cheat and others",
   "files": {
     "NET11": {
-      "name": "Voltcore-1.6.5.9-NET11.zip",
-      "size": 7563644,
-      "sha256": "bcc87486d7d1323a787607ab1bf0683e818184d9c9f7b077be366ae982c4e4a9"
+      "name": "Voltcore-1.6.5.10-NET11.zip",
+      "size": 7582094,
+      "sha256": "a394bdd29781857cee77c164fc59564ed018b1824903a95b6ae032212e8fdeba"
     }
   }
 }
