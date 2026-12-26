@@ -1,12 +1,12 @@
 {
-  "version": "1.6.5.5",
+  "version": "1.6.5.6",
   "date": "2026-12-26",
-  "notes": "New in 1.6.5.5:\n• Fixed a leak: helper programs started by Voltcore left handles open, which added up when it ran for a long time\n• \"Remove Ultimate Performance\" now really removes the plan, including older copies\n• Undoing \"Telemetry off\" no longer stops when Microsoft Defender is not running\n• Settings that Windows cannot report are no longer queried again on every page change",
+  "notes": "New in 1.6.5.6:\n• Undo for every Voltcore setting: a button at the bottom right after each change, plus an entry in the change history\n• Undo also for startup entries, resolution, refresh rate, HDR, color profile, pointer speed, DNS, AMD values, laptop sliders and the graphics card per app\n• First-time setup shows all programs with search, programming languages, explanations on hover and a list of what will change\n• \"Install all add-ons\" in the first-time setup and in the PC check\n• Settings page: switch between tabs and everything at once in every design\n• \"Deactivate All Keyboard Shortcuts\" in the shortcuts window, only for Voltcore\n• If a setting could not be set, the message names it and a click leads to it; the log shows it in color with an error code\n• Voltcore updates appear in the history as old version → new version",
   "files": {
     "NET11": {
-      "name": "Voltcore-1.6.5.5-NET11.zip",
-      "size": 7421455,
-      "sha256": "c194aeef7b6dd8ad2ed9fb80947bd2a207a291bb9b3c14d29e8f4f72aeba1e4f"
+      "name": "Voltcore-1.6.5.6-NET11.zip",
+      "size": 7512832,
+      "sha256": "6b9ea83f4669de6d4ebaae19f20a7ee0006bc6e58600c88b229b190318ccbb1c"
     }
   }
 }
