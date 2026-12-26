@@ -1,12 +1,12 @@
 {
-  "version": "1.6.5.2",
+  "version": "1.6.5.3",
   "date": "2026-12-26",
-  "notes": "New in 1.6.5.2:\n• Buttons with only an icon (such as the eye at the top right) now show it exactly in the middle",
+  "notes": "New in 1.6.5.3:\n• Explanation cards follow the mouse smoothly and no longer flicker when you move down a list",
   "files": {
     "NET11": {
-      "name": "Voltcore-1.6.5.2-NET11.zip",
-      "size": 7359138,
-      "sha256": "6b912a673af9e938492a64b5c7dcb5dfd1f0d2f28cbd02119cb6661a1156fef3"
+      "name": "Voltcore-1.6.5.3-NET11.zip",
+      "size": 7360863,
+      "sha256": "32467204ff91e2041d2fca220717af3b62bb65121fba9e359174e7bdeb61fead"
     }
   }
 }
