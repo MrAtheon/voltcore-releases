@@ -1,12 +1,12 @@
 {
-  "version": "1.6.5.10",
+  "version": "1.6.5.11",
   "date": "2026-12-27",
-  "notes": "New in 1.6.5.10:\n• Own measurement: Ctrl + Alt + S starts and stops it at any time, even in the middle of a match, while the automatic report keeps running\n• Set how long it runs (30 seconds to 60 minutes) and a start delay under Game reports › Recording settings\n• Menus, lobbies and long inventory time are now also recognized by the visible mouse pointer and not counted\n• \"Leave out menus\" can be turned off to measure the whole session\n• Safer with anti-cheat: Voltcore no longer changes the priority of games protected by BattlEye, Easy Anti-Cheat and others",
+  "notes": "New in 1.6.5.11:\n• Game profiles: \"High\" priority works again for all games, including those with anti-cheat. It is the same setting as in Task Manager and only applies where you turn it on",
   "files": {
     "NET11": {
-      "name": "Voltcore-1.6.5.10-NET11.zip",
-      "size": 7582094,
-      "sha256": "a394bdd29781857cee77c164fc59564ed018b1824903a95b6ae032212e8fdeba"
+      "name": "Voltcore-1.6.5.11-NET11.zip",
+      "size": 7580618,
+      "sha256": "aeae0fa8cde1b1f3419ab3af4df6cd0b4bab0c0fb317206404a9ddf60994dbc3"
     }
   }
 }
