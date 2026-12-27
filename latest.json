@@ -1,16 +1,30 @@
 {
- "version": "1.6.5.17",
+ "version": "1.6.5.18",
  "date": "2026-12-27",
- "notes": "New in 1.6.5.17:\n• Beta: Twitch saver for Drops. If only a Twitch stream is running and nobody is at the PC, Voltcore lowers CPU and graphics card to the minimum and turns the screen off, the stream keeps running\n• The screen stays off until you press a key or clearly move the mouse. Laptops may be closed when plugged in\n• Off by default: Settings, Modes, Twitch saver. Voltcore fakes no input and does nothing inside the browser\n• Still being tested: check your Drops progress to see whether Twitch counts with the screen off",
+ "notes": "New in 1.6.5.18:\n• Beta: the Twitch saver has a log. It reads every setting back from Windows and the graphics card once a minute: plan, CPU limit, turbo, GPU limit, screen, staying awake, laptop lid, and whether everything was restored afterwards\n• Shows power and clock before and during the run, for the processor and for NVIDIA cards in desktop PCs\n• \"Copy log\" puts everything in the clipboard for sharing. Only the last 20 runs are kept, nothing is sent",
  "channel": "beta",
  "files": {
   "NET11": {
-   "name": "Voltcore-1.6.5.17-NET11.zip",
-   "size": 7762489,
-   "sha256": "536feffcdbf360c91d92897403f0d180f1642665caac8ef56893cc71b9cb5b6a"
+   "name": "Voltcore-1.6.5.18-NET11.zip",
+   "size": 7797864,
+   "sha256": "91047d4ef484fac3a540d3e608e1eaa6b4cec5465ff164c499868406b9b5d011"
   }
  },
  "history": [
+  {
+   "version": "1.6.5.18",
+   "time": "2026-12-27T16:46:30+01:00",
+   "en": [
+    "Beta: the Twitch saver has a log. It reads every setting back from Windows and the graphics card once a minute: plan, CPU limit, turbo, GPU limit, screen, staying awake, laptop lid, and whether everything was restored afterwards",
+    "Shows power and clock before and during the run, for the processor and for NVIDIA cards in desktop PCs",
+    "\"Copy log\" puts everything in the clipboard for sharing. Only the last 20 runs are kept, nothing is sent"
+   ],
+   "de": [
+    "Beta: Der Twitch-Sparmodus hat ein Protokoll. Es liest jede Minute alles aus Windows und der Grafikkarte zurück: Plan, CPU-Limit, Turbo, GPU-Limit, Bildschirm, Wachbleiben, Laptop-Deckel, und ob danach alles wieder wie vorher ist",
+    "Zeigt Verbrauch und Takt vorher und während des Laufs, für den Prozessor und für NVIDIA-Karten im Desktop-PC",
+    "„Protokoll kopieren“ legt alles zum Weitergeben in die Zwischenablage. Nur die letzten 20 Läufe bleiben, nichts wird verschickt"
+   ]
+  },
   {
    "version": "1.6.5.17",
    "time": "2026-12-27T16:15:23+01:00",
