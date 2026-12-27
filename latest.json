@@ -1,15 +1,35 @@
 {
- "version": "1.6.5.12",
+ "version": "1.6.5.13",
  "date": "2026-12-27",
- "notes": "New in 1.6.5.12:\n• New update log: see when every version was released and what changed, also for old versions. Click the version at the bottom left, then \"Update log\"\n• Shows which version is installed, since when, and which ones are new for you\n• The update window tells you when an update also brings changes from versions you skipped",
+ "notes": "New in 1.6.5.13:\n• Game reports: Ctrl + Alt + S now saves the running session right away and continues with a new one, so you can save after every match\n• If there were only menus since the last save, no report is created\n• With a time limit set, the key still starts your own measurement next to the running session\n• Game reports: export as web page (HTML), image, Excel table, JSON or text\n• Mark several reports with the checkbox, Ctrl + click or Ctrl + A and export or delete them together\n• New: delete all reports at once",
  "files": {
   "NET11": {
-   "name": "Voltcore-1.6.5.12-NET11.zip",
-   "size": 7599511,
-   "sha256": "8ff4d5b267200c1e3a0a6f83d8a6a366f9c2024d7bac39bcadd3c52a357c1b2d"
+   "name": "Voltcore-1.6.5.13-NET11.zip",
+   "size": 7628725,
+   "sha256": "d937b31f9b249925606f54281acc6426986bb8cc4d1faa163f65f31e273705aa"
   }
  },
  "history": [
+  {
+   "version": "1.6.5.13",
+   "time": "2026-12-27T02:07:18+01:00",
+   "en": [
+    "Game reports: Ctrl + Alt + S now saves the running session right away and continues with a new one, so you can save after every match",
+    "If there were only menus since the last save, no report is created",
+    "With a time limit set, the key still starts your own measurement next to the running session",
+    "Game reports: export as web page (HTML), image, Excel table, JSON or text",
+    "Mark several reports with the checkbox, Ctrl + click or Ctrl + A and export or delete them together",
+    "New: delete all reports at once"
+   ],
+   "de": [
+    "Spielberichte: Strg + Alt + S speichert die laufende Session jetzt sofort und macht mit einer neuen weiter, so kannst du nach jedem Match speichern",
+    "Gab es seit dem letzten Speichern nur Menüs, entsteht kein Bericht",
+    "Mit eingestellter Zeitgrenze startet die Taste weiter eine eigene Messung neben der laufenden Session",
+    "Spielberichte: Export als Webseite (HTML), Bild, Excel-Tabelle, JSON oder Text",
+    "Mehrere Berichte per Kästchen, Strg + Klick oder Strg + A markieren und zusammen exportieren oder löschen",
+    "Neu: alle Berichte auf einmal löschen"
+   ]
+  },
   {
    "version": "1.6.5.12",
    "time": "2026-12-27T00:42:17+01:00",
