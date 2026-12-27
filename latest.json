@@ -1,16 +1,32 @@
 {
- "version": "1.6.5.18",
+ "version": "1.6.5.19",
  "date": "2026-12-27",
- "notes": "New in 1.6.5.18:\n• Beta: the Twitch saver has a log. It reads every setting back from Windows and the graphics card once a minute: plan, CPU limit, turbo, GPU limit, screen, staying awake, laptop lid, and whether everything was restored afterwards\n• Shows power and clock before and during the run, for the processor and for NVIDIA cards in desktop PCs\n• \"Copy log\" puts everything in the clipboard for sharing. Only the last 20 runs are kept, nothing is sent",
+ "notes": "New in 1.6.5.19:\n• Beta: the Twitch saver log is now a file. \"Copy as file\", then Ctrl + V in Discord attaches it, or save it wherever you like\n• The log shows how much data arrives per minute, so you can see whether the stream was really running\n• Sound is now logged minute by minute, and the table lines up in every editor\n• Fixed: the Twitch saver was missing in the settings when \"All at once\" was selected",
  "channel": "beta",
  "files": {
   "NET11": {
-   "name": "Voltcore-1.6.5.18-NET11.zip",
-   "size": 7797864,
-   "sha256": "91047d4ef484fac3a540d3e608e1eaa6b4cec5465ff164c499868406b9b5d011"
+   "name": "Voltcore-1.6.5.19-NET11.zip",
+   "size": 7800215,
+   "sha256": "9753ded7709f39ecc91167fc20e44879868968ed894c5fb3ba6fb2b60f504142"
   }
  },
  "history": [
+  {
+   "version": "1.6.5.19",
+   "time": "2026-12-27T18:39:18+01:00",
+   "en": [
+    "Beta: the Twitch saver log is now a file. \"Copy as file\", then Ctrl + V in Discord attaches it, or save it wherever you like",
+    "The log shows how much data arrives per minute, so you can see whether the stream was really running",
+    "Sound is now logged minute by minute, and the table lines up in every editor",
+    "Fixed: the Twitch saver was missing in the settings when \"All at once\" was selected"
+   ],
+   "de": [
+    "Beta: Das Protokoll des Twitch-Sparmodus ist jetzt eine Datei. „Als Datei kopieren“, dann Strg + V in Discord hängt sie an, oder an einem Ort deiner Wahl speichern",
+    "Das Protokoll zeigt, wie viele Daten je Minute ankommen. So sieht man, ob der Stream wirklich lief",
+    "Der Ton steht jetzt Minute für Minute drin, und die Tabelle ist in jedem Editor gerade",
+    "Behoben: Der Twitch-Sparmodus fehlte in den Einstellungen in der Ansicht „Alles auf einmal“"
+   ]
+  },
   {
    "version": "1.6.5.18",
    "time": "2026-12-27T16:46:30+01:00",
