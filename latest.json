@@ -1,15 +1,33 @@
 {
- "version": "1.6.5.14",
+ "version": "1.6.5.15",
  "date": "2026-12-27",
- "notes": "New in 1.6.5.14:\n• Game reports: much more accurate. Hitches right around loading, menus and tabbing out no longer count, and neither do very fast loading screens\n• Fixed: in some games a long intro or a fast main menu made Voltcore count the menu instead of the game\n• Frame generation and games with a second output are counted correctly in more cases, hardware values now cover the same time as the FPS\n• Reports show how much time was menu, loading and tabbed out, and which Voltcore settings changed since the previous report\n• \"Compare\" now compares exactly the two reports you marked\n• Optional: save check data if a report looks wrong (Game reports, Recording settings, off by default)\n• Search lists Voltcore's own functions first and also finds options that need expert mode\n• The undo button shows what it will undo, and the history can undo everything\n• New PC wizard no longer preselects third-party apps, and Clean up no longer preselects the recycle bin\n• Game profiles and game reports are in the sidebar under Gaming, small text is easier to read in all designs",
+ "notes": "New in 1.6.5.15:\n• Game reports: new reports appear right away, no need to close and reopen the window\n• You can see whether a recording is running right now, and for how long\n• New large graph with a time axis: click the graph in a report. Point at it for time, FPS and temperature, zoom with the mouse wheel\n• Cut reports yourself: add gray bars with a right-click and drag their edges, for example over menus or loading screens. FPS and lows are recalculated exactly from every second\n• \"Automatic\" always brings back Voltcore's own result. Cutting works for reports made with this version or later",
  "files": {
   "NET11": {
-   "name": "Voltcore-1.6.5.14-NET11.zip",
-   "size": 7664618,
-   "sha256": "7c054864c31e3f1d9230dc3298190f2e25eab2628a1a8346f6b3c17ceac926ad"
+   "name": "Voltcore-1.6.5.15-NET11.zip",
+   "size": 7726241,
+   "sha256": "192bdca23d2a7d022d10cc5cad6ba5aedfcd5ef2b030230ad34c3bd755f7f55c"
   }
  },
  "history": [
+  {
+   "version": "1.6.5.15",
+   "time": "2026-12-27T13:59:17+01:00",
+   "en": [
+    "Game reports: new reports appear right away, no need to close and reopen the window",
+    "You can see whether a recording is running right now, and for how long",
+    "New large graph with a time axis: click the graph in a report. Point at it for time, FPS and temperature, zoom with the mouse wheel",
+    "Cut reports yourself: add gray bars with a right-click and drag their edges, for example over menus or loading screens. FPS and lows are recalculated exactly from every second",
+    "\"Automatic\" always brings back Voltcore's own result. Cutting works for reports made with this version or later"
+   ],
+   "de": [
+    "Spielberichte: Neue Berichte erscheinen sofort, ohne das Fenster zu schließen",
+    "Du siehst, ob gerade eine Aufnahme läuft und wie lange schon",
+    "Neuer großer Graph mit Zeitachse: im Bericht auf den Graphen klicken. Draufzeigen zeigt Zeitpunkt, FPS und Temperatur, das Mausrad zoomt",
+    "Berichte selbst schneiden: graue Balken per Rechtsklick hinzufügen und am Rand ziehen, zum Beispiel über Menüs oder Ladebildschirme. FPS und Lows werden aus jeder Sekunde genau neu berechnet",
+    "„Automatisch“ holt immer Voltcores eigenes Ergebnis zurück. Schneiden geht bei Berichten ab dieser Version"
+   ]
+  },
   {
    "version": "1.6.5.14",
    "time": "2026-12-27T12:38:04+01:00",
