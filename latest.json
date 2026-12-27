@@ -1,15 +1,28 @@
 {
- "version": "1.6.5.15",
+ "version": "1.6.5.16",
  "date": "2026-12-27",
- "notes": "New in 1.6.5.15:\n• Game reports: new reports appear right away, no need to close and reopen the window\n• You can see whether a recording is running right now, and for how long\n• New large graph with a time axis: click the graph in a report. Point at it for time, FPS and temperature, zoom with the mouse wheel\n• Cut reports yourself: add gray bars with a right-click and drag their edges, for example over menus or loading screens. FPS and lows are recalculated exactly from every second\n• \"Automatic\" always brings back Voltcore's own result. Cutting works for reports made with this version or later",
+ "notes": "New in 1.6.5.16:\n• New: choose the update channel in the update window, stable or beta\n• Beta shows new features first and is less tested. You can switch back to stable any time, your settings are kept",
+ "channel": "stable",
  "files": {
   "NET11": {
-   "name": "Voltcore-1.6.5.15-NET11.zip",
-   "size": 7726241,
-   "sha256": "192bdca23d2a7d022d10cc5cad6ba5aedfcd5ef2b030230ad34c3bd755f7f55c"
+   "name": "Voltcore-1.6.5.16-NET11.zip",
+   "size": 7731760,
+   "sha256": "ea17b2907dd92310a6d4b4aef60249ac3320e6780adebcafff328f1e168a4dfc"
   }
  },
  "history": [
+  {
+   "version": "1.6.5.16",
+   "time": "2026-12-27T16:14:23+01:00",
+   "en": [
+    "New: choose the update channel in the update window, stable or beta",
+    "Beta shows new features first and is less tested. You can switch back to stable any time, your settings are kept"
+   ],
+   "de": [
+    "Neu: Update-Kanal im Update-Fenster wählbar, Stabil oder Beta",
+    "Die Beta zeigt neue Funktionen zuerst und ist weniger getestet. Zurück auf Stabil geht jederzeit, deine Einstellungen bleiben"
+   ]
+  },
   {
    "version": "1.6.5.15",
    "time": "2026-12-27T13:59:17+01:00",
