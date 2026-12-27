@@ -1,16 +1,28 @@
 {
- "version": "1.6.5.19",
+ "version": "1.6.5.20",
  "date": "2026-12-27",
- "notes": "New in 1.6.5.19:\n• Beta: the Twitch saver log is now a file. \"Copy as file\", then Ctrl + V in Discord attaches it, or save it wherever you like\n• The log shows how much data arrives per minute, so you can see whether the stream was really running\n• Sound is now logged minute by minute, and the table lines up in every editor\n• Fixed: the Twitch saver was missing in the settings when \"All at once\" was selected",
+ "notes": "New in 1.6.5.20:\n• Beta: built in an easter egg\n• Beta: the internet column in the Twitch saver log could stay empty. If one network adapter cannot be read, the others now still count",
  "channel": "beta",
  "files": {
   "NET11": {
-   "name": "Voltcore-1.6.5.19-NET11.zip",
-   "size": 7800215,
-   "sha256": "9753ded7709f39ecc91167fc20e44879868968ed894c5fb3ba6fb2b60f504142"
+   "name": "Voltcore-1.6.5.20-NET11.zip",
+   "size": 8338581,
+   "sha256": "3b679378e760d2bbcb5278947eb99c94692c306a11847097bcb6a780a67a78a0"
   }
  },
  "history": [
+  {
+   "version": "1.6.5.20",
+   "time": "2026-12-27T23:11:13+01:00",
+   "en": [
+    "Beta: built in an easter egg",
+    "Beta: the internet column in the Twitch saver log could stay empty. If one network adapter cannot be read, the others now still count"
+   ],
+   "de": [
+    "Beta: Easter Egg eingebaut",
+    "Beta: Die Internet-Spalte im Protokoll des Twitch-Sparmodus konnte leer bleiben. Ist ein Netzwerkadapter nicht lesbar, zählen jetzt trotzdem die anderen"
+   ]
+  },
   {
    "version": "1.6.5.19",
    "time": "2026-12-27T18:39:18+01:00",
