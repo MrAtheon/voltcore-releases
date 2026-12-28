@@ -1,16 +1,30 @@
 {
- "version": "1.6.5.20",
- "date": "2026-12-27",
- "notes": "New in 1.6.5.20:\n• Beta: built in an easter egg\n• Beta: the internet column in the Twitch saver log could stay empty. If one network adapter cannot be read, the others now still count",
+ "version": "1.6.5.21",
+ "date": "2026-12-28",
+ "notes": "New in 1.6.5.21:\n• Beta: Twitch saver can keep the browser awake. Every 30 or 60 minutes the screen turns on briefly, the browser window goes large and back, then the screen turns off again. Can be turned off\n• Beta: if the stream stands still, the browser is woken up right away\n• Beta: the Twitch saver log now shows when the browser was woken up and when the PC was locked",
  "channel": "beta",
  "files": {
   "NET11": {
-   "name": "Voltcore-1.6.5.20-NET11.zip",
-   "size": 8338581,
-   "sha256": "3b679378e760d2bbcb5278947eb99c94692c306a11847097bcb6a780a67a78a0"
+   "name": "Voltcore-1.6.5.21-NET11.zip",
+   "size": 8342336,
+   "sha256": "a0b20ee28ab4663c057848bf98d6d24a3f462186fd3d4e2368d1b7f48ea27182"
   }
  },
  "history": [
+  {
+   "version": "1.6.5.21",
+   "time": "2026-12-28T01:00:21+01:00",
+   "en": [
+    "Beta: Twitch saver can keep the browser awake. Every 30 or 60 minutes the screen turns on briefly, the browser window goes large and back, then the screen turns off again. Can be turned off",
+    "Beta: if the stream stands still, the browser is woken up right away",
+    "Beta: the Twitch saver log now shows when the browser was woken up and when the PC was locked"
+   ],
+   "de": [
+    "Beta: Der Twitch-Sparmodus kann den Browser wach halten. Alle 30 oder 60 Minuten geht der Bildschirm kurz an, das Browser-Fenster einmal groß und zurück, dann der Bildschirm wieder aus. Abschaltbar",
+    "Beta: Steht der Stream, wird der Browser sofort aufgeweckt",
+    "Beta: Das Protokoll des Twitch-Sparmodus zeigt jetzt, wann der Browser aufgeweckt und wann der PC gesperrt wurde"
+   ]
+  },
   {
    "version": "1.6.5.20",
    "time": "2026-12-27T23:11:13+01:00",
