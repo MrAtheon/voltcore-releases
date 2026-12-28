@@ -1,16 +1,38 @@
 {
- "version": "1.6.5.22",
+ "version": "1.6.6.0",
  "date": "2026-12-28",
- "notes": "New in 1.6.5.22:\n• Beta: new drop helper in the Twitch saver. If the stream is paused or stuck, Voltcore resumes it through the Windows media controls, at most 3 times per hour\n• Beta: while the Twitch saver runs, the PC saves power but the browser does not. The Twitch tab is not put to sleep in Chrome, Edge and Brave, and Windows may not throttle the browser. Everything is put back afterwards\n• Beta: notification when the stream stops and a reminder to claim drops, with a shortcut to the Drops inventory\n• Beta: the log now shows how long the stream was really playing",
+ "notes": "New in 1.6.6.0:\n• Beta: \"Keep the browser awake\" could stop the stream after 30 minutes. It is now off by default and never touches the browser window while the screen is off\n• Beta: Twitch saver review. A sleeping PC, a failed restore or a single error no longer ends the night, a crashed player is reported sooner with the hint to reload the page, and a silent stream with data no longer counts as stopped\n• Beta: on laptops the Twitch saver now leaves the graphics card alone\n• Game Report: long loading screens with low FPS are no longer counted as play while the real raid was left out\n• Game Report: very low FPS is no longer called \"very smooth\", and lost frame data is pointed out\n• Live history: gaps after sleep, a correct average when the interval changes, clearer axis, peak labels and \"Last\" instead of \"Now\" when nothing is being measured\n• Live history: less work while a game runs in front",
  "channel": "beta",
  "files": {
   "NET11": {
-   "name": "Voltcore-1.6.5.22-NET11.zip",
-   "size": 8371989,
-   "sha256": "4a8f1765872e19a687127d65fabb8221aa79327fdf72cbbfaa275aa8ebe6ab06"
+   "name": "Voltcore-1.6.6.0-NET11.zip",
+   "size": 8395552,
+   "sha256": "6f10e7540bcac0c1077a3f834f61c8f1498dc9dbd64cb4800ffe8fbc8b734434"
   }
  },
  "history": [
+  {
+   "version": "1.6.6.0",
+   "time": "2026-12-28T08:32:43+01:00",
+   "en": [
+    "Beta: \"Keep the browser awake\" could stop the stream after 30 minutes. It is now off by default and never touches the browser window while the screen is off",
+    "Beta: Twitch saver review. A sleeping PC, a failed restore or a single error no longer ends the night, a crashed player is reported sooner with the hint to reload the page, and a silent stream with data no longer counts as stopped",
+    "Beta: on laptops the Twitch saver now leaves the graphics card alone",
+    "Game Report: long loading screens with low FPS are no longer counted as play while the real raid was left out",
+    "Game Report: very low FPS is no longer called \"very smooth\", and lost frame data is pointed out",
+    "Live history: gaps after sleep, a correct average when the interval changes, clearer axis, peak labels and \"Last\" instead of \"Now\" when nothing is being measured",
+    "Live history: less work while a game runs in front"
+   ],
+   "de": [
+    "Beta: „Browser wach halten“ konnte den Stream nach 30 Minuten abbrechen. Es ist jetzt ab Werk aus und fasst das Browser-Fenster bei dunklem Bildschirm nie an",
+    "Beta: Twitch-Sparmodus überprüft. Ruhezustand, ein misslungenes Zurückstellen oder ein einzelner Fehler beenden die Nacht nicht mehr, ein abgestürzter Player wird früher gemeldet, und ein stummer Stream mit Daten gilt nicht mehr als angehalten",
+    "Beta: Am Laptop lässt der Twitch-Sparmodus die Grafikkarte jetzt in Ruhe",
+    "Spielbericht: Langes Laden mit wenig FPS zählt nicht mehr als Spiel, während der echte Raid wegfiel",
+    "Spielbericht: Sehr wenig FPS heißt nicht mehr „Sehr flüssig“, und verlorene Bilddaten werden genannt",
+    "Live-Verlauf: Lücken nach dem Ruhezustand, richtiger Mittelwert bei geändertem Takt, klarere Achse und Spitzen, „Zuletzt“ statt „Jetzt“, wenn nichts gemessen wird",
+    "Live-Verlauf: weniger Arbeit, während davor ein Spiel läuft"
+   ]
+  },
   {
    "version": "1.6.5.22",
    "time": "2026-12-28T01:51:28+01:00",
