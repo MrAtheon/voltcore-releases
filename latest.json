@@ -1,16 +1,28 @@
 {
- "version": "1.6.6.0",
+ "version": "1.6.6.1",
  "date": "2026-12-28",
- "notes": "New in 1.6.6.0:\n• Beta: \"Keep the browser awake\" could stop the stream after 30 minutes. It is now off by default and never touches the browser window while the screen is off\n• Beta: Twitch saver review. A sleeping PC, a failed restore or a single error no longer ends the night, a crashed player is reported sooner with the hint to reload the page, and a silent stream with data no longer counts as stopped\n• Beta: on laptops the Twitch saver now leaves the graphics card alone\n• Game Report: long loading screens with low FPS are no longer counted as play while the real raid was left out\n• Game Report: very low FPS is no longer called \"very smooth\", and lost frame data is pointed out\n• Live history: gaps after sleep, a correct average when the interval changes, clearer axis, peak labels and \"Last\" instead of \"Now\" when nothing is being measured\n• Live history: less work while a game runs in front",
+ "notes": "New in 1.6.6.1:\n• Beta: removed \"Keep the browser awake\" from the Twitch saver completely. It stopped the stream after 30 minutes in two real runs. The browser is still kept from sleeping\n• Beta: if the Twitch player crashes (\"error while decoding the video\"), Voltcore now reloads the page, at most 3 times per hour and only with internet. You can test it in the Drops tab",
  "channel": "beta",
  "files": {
   "NET11": {
-   "name": "Voltcore-1.6.6.0-NET11.zip",
-   "size": 8395552,
-   "sha256": "6f10e7540bcac0c1077a3f834f61c8f1498dc9dbd64cb4800ffe8fbc8b734434"
+   "name": "Voltcore-1.6.6.1-NET11.zip",
+   "size": 8394017,
+   "sha256": "e7d050a0faca2213a4d3f714cf314667a4cc1b8b918d141230c3031ad9a7d9d9"
   }
  },
  "history": [
+  {
+   "version": "1.6.6.1",
+   "time": "2026-12-28T11:40:26+01:00",
+   "en": [
+    "Beta: removed \"Keep the browser awake\" from the Twitch saver completely. It stopped the stream after 30 minutes in two real runs. The browser is still kept from sleeping",
+    "Beta: if the Twitch player crashes (\"error while decoding the video\"), Voltcore now reloads the page, at most 3 times per hour and only with internet. You can test it in the Drops tab"
+   ],
+   "de": [
+    "Beta: „Browser wach halten“ ist ganz aus dem Twitch-Sparmodus entfernt. Es hat den Stream in zwei echten Läufen nach 30 Minuten abgebrochen. Vor dem Schlafen bleibt der Browser weiter geschützt",
+    "Beta: Stürzt der Twitch-Player ab („Fehler während der Videodecodierung“), lädt Voltcore die Seite jetzt neu, höchstens 3 Mal pro Stunde und nur mit Internet. Testen kannst du das im Reiter Drops"
+   ]
+  },
   {
    "version": "1.6.6.0",
    "time": "2026-12-28T08:32:43+01:00",
