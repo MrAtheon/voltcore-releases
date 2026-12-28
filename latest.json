@@ -1,16 +1,32 @@
 {
- "version": "1.6.6.2",
+ "version": "1.6.6.3",
  "date": "2026-12-28",
- "notes": "New in 1.6.6.2:\n• Beta: some laptops froze Voltcore as soon as the Twitch saver turned the screen off. Voltcore now asks Windows not to pause it\n• Beta: new choice for the screen in the Twitch saver: turn off, only dim or leave on. If a laptop still falls asleep, Voltcore switches to \"only dim\" by itself\n• Beta: the Twitch saver log shows when Windows put the PC to sleep and woke it up",
+ "notes": "New in 1.6.6.3:\n• Fixed: after the PC had been asleep, Voltcore thought nobody had been there for weeks. The Twitch saver then started within seconds, even while you moved the mouse, and Smart Auto could switch to idle. Cause: .NET 11 counts time differently after sleep\n• Beta: fixed the Twitch saver turning the screen black again right after you came back. Pressing \"Start now\" twice made it restart by itself\n• Beta: any key or mouse movement now ends the Twitch saver at once, slow touchpad movements too. After that it does not start by itself for at least 5 minutes without input\n• Beta: if the screen comes on without a recognised input, it turns off again after 20 seconds at the earliest and stays on after a few times",
  "channel": "beta",
  "files": {
   "NET11": {
-   "name": "Voltcore-1.6.6.2-NET11.zip",
-   "size": 8400768,
-   "sha256": "48efe959e6290a72542b188f4b6d2f89d298b9f2655174236844ea551602976e"
+   "name": "Voltcore-1.6.6.3-NET11.zip",
+   "size": 8402145,
+   "sha256": "353bc18fcf1fde1a3c48618efb6820f21556ed2d458962f4b2c5eadf350198b3"
   }
  },
  "history": [
+  {
+   "version": "1.6.6.3",
+   "time": "2026-12-28T13:12:49+01:00",
+   "en": [
+    "Fixed: after the PC had been asleep, Voltcore thought nobody had been there for weeks. The Twitch saver then started within seconds, even while you moved the mouse, and Smart Auto could switch to idle. Cause: .NET 11 counts time differently after sleep",
+    "Beta: fixed the Twitch saver turning the screen black again right after you came back. Pressing \"Start now\" twice made it restart by itself",
+    "Beta: any key or mouse movement now ends the Twitch saver at once, slow touchpad movements too. After that it does not start by itself for at least 5 minutes without input",
+    "Beta: if the screen comes on without a recognised input, it turns off again after 20 seconds at the earliest and stays on after a few times"
+   ],
+   "de": [
+    "Behoben: Hatte der PC geschlafen, glaubte Voltcore, es sei seit Wochen niemand da. Der Twitch-Sparmodus startete dann nach Sekunden, auch während du die Maus bewegt hast, und Smart Auto konnte in den Leerlauf schalten. Ursache: .NET 11 zählt die Zeit nach dem Schlafen anders",
+    "Beta: Der Twitch-Sparmodus machte den Bildschirm wieder schwarz, kaum dass du zurück warst. Zweimal „Jetzt starten“ ließ ihn von selbst neu anlaufen. Behoben",
+    "Beta: Jede Taste oder Mausbewegung beendet den Twitch-Sparmodus jetzt sofort, auch langsames Schieben am Touchpad. Danach startet er frühestens nach 5 Minuten ohne Eingabe wieder von allein",
+    "Beta: Geht der Bildschirm an, ohne dass eine Eingabe erkannt wurde, geht er frühestens nach 20 Sekunden wieder aus und bleibt nach einigen Malen an"
+   ]
+  },
   {
    "version": "1.6.6.2",
    "time": "2026-12-28T12:48:29+01:00",
