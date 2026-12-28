@@ -1,16 +1,30 @@
 {
- "version": "1.6.6.1",
+ "version": "1.6.6.2",
  "date": "2026-12-28",
- "notes": "New in 1.6.6.1:\n• Beta: removed \"Keep the browser awake\" from the Twitch saver completely. It stopped the stream after 30 minutes in two real runs. The browser is still kept from sleeping\n• Beta: if the Twitch player crashes (\"error while decoding the video\"), Voltcore now reloads the page, at most 3 times per hour and only with internet. You can test it in the Drops tab",
+ "notes": "New in 1.6.6.2:\n• Beta: some laptops froze Voltcore as soon as the Twitch saver turned the screen off. Voltcore now asks Windows not to pause it\n• Beta: new choice for the screen in the Twitch saver: turn off, only dim or leave on. If a laptop still falls asleep, Voltcore switches to \"only dim\" by itself\n• Beta: the Twitch saver log shows when Windows put the PC to sleep and woke it up",
  "channel": "beta",
  "files": {
   "NET11": {
-   "name": "Voltcore-1.6.6.1-NET11.zip",
-   "size": 8394017,
-   "sha256": "e7d050a0faca2213a4d3f714cf314667a4cc1b8b918d141230c3031ad9a7d9d9"
+   "name": "Voltcore-1.6.6.2-NET11.zip",
+   "size": 8400768,
+   "sha256": "48efe959e6290a72542b188f4b6d2f89d298b9f2655174236844ea551602976e"
   }
  },
  "history": [
+  {
+   "version": "1.6.6.2",
+   "time": "2026-12-28T12:48:29+01:00",
+   "en": [
+    "Beta: some laptops froze Voltcore as soon as the Twitch saver turned the screen off. Voltcore now asks Windows not to pause it",
+    "Beta: new choice for the screen in the Twitch saver: turn off, only dim or leave on. If a laptop still falls asleep, Voltcore switches to \"only dim\" by itself",
+    "Beta: the Twitch saver log shows when Windows put the PC to sleep and woke it up"
+   ],
+   "de": [
+    "Beta: Manche Laptops froren Voltcore ein, sobald der Twitch-Sparmodus den Bildschirm ausschaltete. Voltcore bittet Windows jetzt, es nicht anzuhalten",
+    "Beta: Neue Auswahl für den Bildschirm im Twitch-Sparmodus: ausschalten, nur dunkel oder an lassen. Schläft ein Laptop trotzdem ein, stellt Voltcore selbst auf „nur dunkel“ um",
+    "Beta: Das Protokoll des Twitch-Sparmodus zeigt, wann Windows den PC schlafen gelegt und geweckt hat"
+   ]
+  },
   {
    "version": "1.6.6.1",
    "time": "2026-12-28T11:40:26+01:00",
