@@ -1,16 +1,188 @@
 {
- "version": "1.6.5.16",
- "date": "2026-12-27",
- "notes": "New in 1.6.5.16:\n• New: choose the update channel in the update window, stable or beta\n• Beta shows new features first and is less tested. You can switch back to stable any time, your settings are kept",
+ "version": "1.6.6.4",
+ "date": "2026-12-28",
+ "notes": "New in 1.6.6.4:\n• New: Twitch saver for Drops, now for everyone. If only a Twitch stream is running and nobody is at the PC, Voltcore lowers the power use and turns the screen off, the stream keeps playing. Any key or mouse movement brings everything back\n• Twitch saver: resumes a paused stream, reloads the page if the player crashes, tells you if the stream stops and reminds you to claim. It fakes no input and claims nothing for you\n• Off by default: Settings, Modes, Twitch saver. Whether your Drop counts with the screen off is shown by your progress on Twitch\n• Fixed: after the PC had been asleep, Voltcore thought nobody was there, and Smart Auto could switch to idle too early\n• Game Report: long loading screens with low FPS no longer count as play, and lost frame data is pointed out\n• Live history: gaps after sleep, a correct average, a clearer axis and less work while a game runs in front",
  "channel": "stable",
  "files": {
   "NET11": {
-   "name": "Voltcore-1.6.5.16-NET11.zip",
-   "size": 7731760,
-   "sha256": "ea17b2907dd92310a6d4b4aef60249ac3320e6780adebcafff328f1e168a4dfc"
+   "name": "Voltcore-1.6.6.4-NET11.zip",
+   "size": 7870747,
+   "sha256": "952890f5dea8f75b470f2266870ff34ff28d19c3a0ed9a4e9c60128b00c878b8"
   }
  },
  "history": [
+  {
+   "version": "1.6.6.4",
+   "time": "2026-12-28T16:03:34+01:00",
+   "en": [
+    "New: Twitch saver for Drops, now for everyone. If only a Twitch stream is running and nobody is at the PC, Voltcore lowers the power use and turns the screen off, the stream keeps playing. Any key or mouse movement brings everything back",
+    "Twitch saver: resumes a paused stream, reloads the page if the player crashes, tells you if the stream stops and reminds you to claim. It fakes no input and claims nothing for you",
+    "Off by default: Settings, Modes, Twitch saver. Whether your Drop counts with the screen off is shown by your progress on Twitch",
+    "Fixed: after the PC had been asleep, Voltcore thought nobody was there, and Smart Auto could switch to idle too early",
+    "Game Report: long loading screens with low FPS no longer count as play, and lost frame data is pointed out",
+    "Live history: gaps after sleep, a correct average, a clearer axis and less work while a game runs in front"
+   ],
+   "de": [
+    "Neu: Twitch-Sparmodus für Drops, jetzt für alle. Läuft nur ein Twitch-Stream und ist niemand am PC, senkt Voltcore den Verbrauch und macht den Bildschirm aus, der Stream läuft weiter. Eine Taste oder Mausbewegung holt alles zurück",
+    "Twitch-Sparmodus: setzt einen pausierten Stream fort, lädt die Seite bei einem Absturz neu, meldet Stillstand und erinnert ans Abholen. Er täuscht keine Eingaben vor und holt nichts für dich ab",
+    "Ab Werk aus: Einstellungen, Modi, Twitch-Sparmodus. Ob dein Drop bei dunklem Bildschirm zählt, zeigt dein Fortschritt auf Twitch",
+    "Behoben: Hatte der PC geschlafen, glaubte Voltcore, es sei niemand da, und Smart Auto konnte zu früh in den Leerlauf schalten",
+    "Game Report: Lange Ladebildschirme mit wenig FPS zählen nicht mehr als Spielzeit, und verlorene Bilddaten werden angezeigt",
+    "Live-Verlauf: Lücken nach dem Ruhezustand, richtiger Durchschnitt, klarere Achse und weniger Arbeit, während ein Spiel vorn läuft"
+   ]
+  },
+  {
+   "version": "1.6.6.3",
+   "time": "2026-12-28T13:12:49+01:00",
+   "en": [
+    "Fixed: after the PC had been asleep, Voltcore thought nobody had been there for weeks. The Twitch saver then started within seconds, even while you moved the mouse, and Smart Auto could switch to idle. Cause: .NET 11 counts time differently after sleep",
+    "Beta: fixed the Twitch saver turning the screen black again right after you came back. Pressing \"Start now\" twice made it restart by itself",
+    "Beta: any key or mouse movement now ends the Twitch saver at once, slow touchpad movements too. After that it does not start by itself for at least 5 minutes without input",
+    "Beta: if the screen comes on without a recognised input, it turns off again after 20 seconds at the earliest and stays on after a few times"
+   ],
+   "de": [
+    "Behoben: Hatte der PC geschlafen, glaubte Voltcore, es sei seit Wochen niemand da. Der Twitch-Sparmodus startete dann nach Sekunden, auch während du die Maus bewegt hast, und Smart Auto konnte in den Leerlauf schalten. Ursache: .NET 11 zählt die Zeit nach dem Schlafen anders",
+    "Beta: Der Twitch-Sparmodus machte den Bildschirm wieder schwarz, kaum dass du zurück warst. Zweimal „Jetzt starten“ ließ ihn von selbst neu anlaufen. Behoben",
+    "Beta: Jede Taste oder Mausbewegung beendet den Twitch-Sparmodus jetzt sofort, auch langsames Schieben am Touchpad. Danach startet er frühestens nach 5 Minuten ohne Eingabe wieder von allein",
+    "Beta: Geht der Bildschirm an, ohne dass eine Eingabe erkannt wurde, geht er frühestens nach 20 Sekunden wieder aus und bleibt nach einigen Malen an"
+   ]
+  },
+  {
+   "version": "1.6.6.2",
+   "time": "2026-12-28T12:48:29+01:00",
+   "en": [
+    "Beta: some laptops froze Voltcore as soon as the Twitch saver turned the screen off. Voltcore now asks Windows not to pause it",
+    "Beta: new choice for the screen in the Twitch saver: turn off, only dim or leave on. If a laptop still falls asleep, Voltcore switches to \"only dim\" by itself",
+    "Beta: the Twitch saver log shows when Windows put the PC to sleep and woke it up"
+   ],
+   "de": [
+    "Beta: Manche Laptops froren Voltcore ein, sobald der Twitch-Sparmodus den Bildschirm ausschaltete. Voltcore bittet Windows jetzt, es nicht anzuhalten",
+    "Beta: Neue Auswahl für den Bildschirm im Twitch-Sparmodus: ausschalten, nur dunkel oder an lassen. Schläft ein Laptop trotzdem ein, stellt Voltcore selbst auf „nur dunkel“ um",
+    "Beta: Das Protokoll des Twitch-Sparmodus zeigt, wann Windows den PC schlafen gelegt und geweckt hat"
+   ]
+  },
+  {
+   "version": "1.6.6.1",
+   "time": "2026-12-28T11:40:26+01:00",
+   "en": [
+    "Beta: removed \"Keep the browser awake\" from the Twitch saver completely. It stopped the stream after 30 minutes in two real runs. The browser is still kept from sleeping",
+    "Beta: if the Twitch player crashes (\"error while decoding the video\"), Voltcore now reloads the page, at most 3 times per hour and only with internet. You can test it in the Drops tab"
+   ],
+   "de": [
+    "Beta: „Browser wach halten“ ist ganz aus dem Twitch-Sparmodus entfernt. Es hat den Stream in zwei echten Läufen nach 30 Minuten abgebrochen. Vor dem Schlafen bleibt der Browser weiter geschützt",
+    "Beta: Stürzt der Twitch-Player ab („Fehler während der Videodecodierung“), lädt Voltcore die Seite jetzt neu, höchstens 3 Mal pro Stunde und nur mit Internet. Testen kannst du das im Reiter Drops"
+   ]
+  },
+  {
+   "version": "1.6.6.0",
+   "time": "2026-12-28T08:32:43+01:00",
+   "en": [
+    "Beta: \"Keep the browser awake\" could stop the stream after 30 minutes. It is now off by default and never touches the browser window while the screen is off",
+    "Beta: Twitch saver review. A sleeping PC, a failed restore or a single error no longer ends the night, a crashed player is reported sooner with the hint to reload the page, and a silent stream with data no longer counts as stopped",
+    "Beta: on laptops the Twitch saver now leaves the graphics card alone",
+    "Game Report: long loading screens with low FPS are no longer counted as play while the real raid was left out",
+    "Game Report: very low FPS is no longer called \"very smooth\", and lost frame data is pointed out",
+    "Live history: gaps after sleep, a correct average when the interval changes, clearer axis, peak labels and \"Last\" instead of \"Now\" when nothing is being measured",
+    "Live history: less work while a game runs in front"
+   ],
+   "de": [
+    "Beta: „Browser wach halten“ konnte den Stream nach 30 Minuten abbrechen. Es ist jetzt ab Werk aus und fasst das Browser-Fenster bei dunklem Bildschirm nie an",
+    "Beta: Twitch-Sparmodus überprüft. Ruhezustand, ein misslungenes Zurückstellen oder ein einzelner Fehler beenden die Nacht nicht mehr, ein abgestürzter Player wird früher gemeldet, und ein stummer Stream mit Daten gilt nicht mehr als angehalten",
+    "Beta: Am Laptop lässt der Twitch-Sparmodus die Grafikkarte jetzt in Ruhe",
+    "Spielbericht: Langes Laden mit wenig FPS zählt nicht mehr als Spiel, während der echte Raid wegfiel",
+    "Spielbericht: Sehr wenig FPS heißt nicht mehr „Sehr flüssig“, und verlorene Bilddaten werden genannt",
+    "Live-Verlauf: Lücken nach dem Ruhezustand, richtiger Mittelwert bei geändertem Takt, klarere Achse und Spitzen, „Zuletzt“ statt „Jetzt“, wenn nichts gemessen wird",
+    "Live-Verlauf: weniger Arbeit, während davor ein Spiel läuft"
+   ]
+  },
+  {
+   "version": "1.6.5.22",
+   "time": "2026-12-28T01:51:28+01:00",
+   "en": [
+    "Beta: new drop helper in the Twitch saver. If the stream is paused or stuck, Voltcore resumes it through the Windows media controls, at most 3 times per hour",
+    "Beta: while the Twitch saver runs, the PC saves power but the browser does not. The Twitch tab is not put to sleep in Chrome, Edge and Brave, and Windows may not throttle the browser. Everything is put back afterwards",
+    "Beta: notification when the stream stops and a reminder to claim drops, with a shortcut to the Drops inventory",
+    "Beta: the log now shows how long the stream was really playing"
+   ],
+   "de": [
+    "Beta: Neuer Drop-Helfer im Twitch-Sparmodus. Ist der Stream pausiert oder hängt er, lässt Voltcore ihn über die Mediensteuerung von Windows weiterlaufen, höchstens 3 Mal pro Stunde",
+    "Beta: Solange der Twitch-Sparmodus läuft, spart der PC, der Browser aber nicht. Der Twitch-Tab wird in Chrome, Edge und Brave nicht schlafen gelegt, und Windows darf den Browser nicht drosseln. Danach ist alles wie vorher",
+    "Beta: Hinweis, wenn der Stream steht, und Erinnerung ans Abholen der Drops, mit direktem Weg zum Drops-Inventar",
+    "Beta: Das Protokoll zeigt jetzt, wie lange der Stream wirklich lief"
+   ]
+  },
+  {
+   "version": "1.6.5.21",
+   "time": "2026-12-28T01:00:21+01:00",
+   "en": [
+    "Beta: Twitch saver can keep the browser awake. Every 30 or 60 minutes the screen turns on briefly, the browser window goes large and back, then the screen turns off again. Can be turned off",
+    "Beta: if the stream stands still, the browser is woken up right away",
+    "Beta: the Twitch saver log now shows when the browser was woken up and when the PC was locked"
+   ],
+   "de": [
+    "Beta: Der Twitch-Sparmodus kann den Browser wach halten. Alle 30 oder 60 Minuten geht der Bildschirm kurz an, das Browser-Fenster einmal groß und zurück, dann der Bildschirm wieder aus. Abschaltbar",
+    "Beta: Steht der Stream, wird der Browser sofort aufgeweckt",
+    "Beta: Das Protokoll des Twitch-Sparmodus zeigt jetzt, wann der Browser aufgeweckt und wann der PC gesperrt wurde"
+   ]
+  },
+  {
+   "version": "1.6.5.20",
+   "time": "2026-12-27T23:11:13+01:00",
+   "en": [
+    "Beta: built in an easter egg",
+    "Beta: the internet column in the Twitch saver log could stay empty. If one network adapter cannot be read, the others now still count"
+   ],
+   "de": [
+    "Beta: Easter Egg eingebaut",
+    "Beta: Die Internet-Spalte im Protokoll des Twitch-Sparmodus konnte leer bleiben. Ist ein Netzwerkadapter nicht lesbar, zählen jetzt trotzdem die anderen"
+   ]
+  },
+  {
+   "version": "1.6.5.19",
+   "time": "2026-12-27T18:39:18+01:00",
+   "en": [
+    "Beta: the Twitch saver log is now a file. \"Copy as file\", then Ctrl + V in Discord attaches it, or save it wherever you like",
+    "The log shows how much data arrives per minute, so you can see whether the stream was really running",
+    "Sound is now logged minute by minute, and the table lines up in every editor",
+    "Fixed: the Twitch saver was missing in the settings when \"All at once\" was selected"
+   ],
+   "de": [
+    "Beta: Das Protokoll des Twitch-Sparmodus ist jetzt eine Datei. „Als Datei kopieren“, dann Strg + V in Discord hängt sie an, oder an einem Ort deiner Wahl speichern",
+    "Das Protokoll zeigt, wie viele Daten je Minute ankommen. So sieht man, ob der Stream wirklich lief",
+    "Der Ton steht jetzt Minute für Minute drin, und die Tabelle ist in jedem Editor gerade",
+    "Behoben: Der Twitch-Sparmodus fehlte in den Einstellungen in der Ansicht „Alles auf einmal“"
+   ]
+  },
+  {
+   "version": "1.6.5.18",
+   "time": "2026-12-27T16:46:30+01:00",
+   "en": [
+    "Beta: the Twitch saver has a log. It reads every setting back from Windows and the graphics card once a minute: plan, CPU limit, turbo, GPU limit, screen, staying awake, laptop lid, and whether everything was restored afterwards",
+    "Shows power and clock before and during the run, for the processor and for NVIDIA cards in desktop PCs",
+    "\"Copy log\" puts everything in the clipboard for sharing. Only the last 20 runs are kept, nothing is sent"
+   ],
+   "de": [
+    "Beta: Der Twitch-Sparmodus hat ein Protokoll. Es liest jede Minute alles aus Windows und der Grafikkarte zurück: Plan, CPU-Limit, Turbo, GPU-Limit, Bildschirm, Wachbleiben, Laptop-Deckel, und ob danach alles wieder wie vorher ist",
+    "Zeigt Verbrauch und Takt vorher und während des Laufs, für den Prozessor und für NVIDIA-Karten im Desktop-PC",
+    "„Protokoll kopieren“ legt alles zum Weitergeben in die Zwischenablage. Nur die letzten 20 Läufe bleiben, nichts wird verschickt"
+   ]
+  },
+  {
+   "version": "1.6.5.17",
+   "time": "2026-12-27T16:15:23+01:00",
+   "en": [
+    "Beta: Twitch saver for Drops. If only a Twitch stream is running and nobody is at the PC, Voltcore lowers CPU and graphics card to the minimum and turns the screen off, the stream keeps running",
+    "The screen stays off until you press a key or clearly move the mouse. Laptops may be closed when plugged in",
+    "Off by default: Settings, Modes, Twitch saver. Voltcore fakes no input and does nothing inside the browser",
+    "Still being tested: check your Drops progress to see whether Twitch counts with the screen off"
+   ],
+   "de": [
+    "Beta: Twitch-Sparmodus für Drops. Läuft nur ein Twitch-Stream und ist niemand am PC, stellt Voltcore Prozessor und Grafikkarte auf Minimum und schaltet den Bildschirm aus, der Stream läuft weiter",
+    "Der Bildschirm bleibt aus, bis du eine Taste drückst oder die Maus deutlich bewegst. Laptops dürfen am Strom zugeklappt sein",
+    "Normal aus: Einstellungen, Modi, Twitch-Sparmodus. Voltcore täuscht keine Eingaben vor und macht nichts im Browser",
+    "Noch im Test: Ob Twitch bei dunklem Bildschirm weiterzählt, siehst du an deinem Drop-Fortschritt"
+   ]
+  },
   {
    "version": "1.6.5.16",
    "time": "2026-12-27T16:14:23+01:00",
