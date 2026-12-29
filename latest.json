@@ -1,16 +1,28 @@
 {
- "version": "1.6.6.6",
+ "version": "1.6.6.7",
  "date": "2026-12-29",
- "notes": "New in 1.6.6.6:\n• New page under Utilities: \"Discord & Twitch\" with Discord status, \"do not go idle\" and the Twitch saver\n• \"Discord: do not go idle\": choose how often the mouse moves, 30 seconds to 5 minutes, and how strongly\n• Only one of the two runs: turning on \"do not go idle\" turns the Twitch saver off, and the other way round",
+ "notes": "New in 1.6.6.7:\n• Twitch saver: the waiting time can now be as short as 30 seconds, 1 or 2 minutes. You find it under Utilities, Discord & Twitch, and in the saver itself\n• Twitch saver: it now starts a few seconds after the chosen time, before it took about 15 seconds longer. After you moved the mouse, the chosen time counts again too, no longer at least 5 minutes",
  "channel": "beta",
  "files": {
   "NET11": {
-   "name": "Voltcore-1.6.6.6-NET11.zip",
-   "size": 8424938,
-   "sha256": "c1956f4b5bff31e55a7eb37ff0128f15b22e5510d9561d8cbf74496e1ffcb422"
+   "name": "Voltcore-1.6.6.7-NET11.zip",
+   "size": 8426744,
+   "sha256": "a95df32fba159dbc4a311747a5e31c12b84173b9bbc2a2e078faed7239e79824"
   }
  },
  "history": [
+  {
+   "version": "1.6.6.7",
+   "time": "2026-12-29T20:34:06+01:00",
+   "en": [
+    "Twitch saver: the waiting time can now be as short as 30 seconds, 1 or 2 minutes. You find it under Utilities, Discord & Twitch, and in the saver itself",
+    "Twitch saver: it now starts a few seconds after the chosen time, before it took about 15 seconds longer. After you moved the mouse, the chosen time counts again too, no longer at least 5 minutes"
+   ],
+   "de": [
+    "Twitch-Sparmodus: Die Wartezeit geht jetzt bis auf 30 Sekunden, 1 oder 2 Minuten herunter. Zu finden unter Werkzeuge, Discord & Twitch, und im Sparmodus selbst",
+    "Twitch-Sparmodus: startet jetzt wenige Sekunden nach der gewählten Zeit, vorher dauerte es etwa 15 Sekunden länger. Auch nach einer Mausbewegung gilt wieder deine Zeit, nicht mehr mindestens 5 Minuten"
+   ]
+  },
   {
    "version": "1.6.6.6",
    "time": "2026-12-29T13:23:53+01:00",
