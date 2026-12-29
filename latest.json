@@ -1,16 +1,30 @@
 {
- "version": "1.6.6.5",
+ "version": "1.6.6.6",
  "date": "2026-12-29",
- "notes": "New in 1.6.6.5:\n• Beta: if the stream stops after a raid while the screen is off, the Twitch saver now turns the screen on, reloads the page, waits until the stream really plays and turns the screen off again\n• Beta: if a laptop does not let the screen turn on, Voltcore switches to \"only dim\" for the next run. The page then stays visible for the browser\n• Beta: new test under Drops, \"Test reload\", \"With the screen off\". It shows in one minute what works on your PC\n• Beta: the log reports a channel change once, no longer on every reload\n• Beta: new under Utilities, \"Discord: do not go idle\". While you are away, the mouse moves a few pixels every 2 to 4 minutes. No clicks, never in games or in the Twitch saver. Off by default",
+ "notes": "New in 1.6.6.6:\n• New page under Utilities: \"Discord & Twitch\" with Discord status, \"do not go idle\" and the Twitch saver\n• \"Discord: do not go idle\": choose how often the mouse moves, 30 seconds to 5 minutes, and how strongly\n• Only one of the two runs: turning on \"do not go idle\" turns the Twitch saver off, and the other way round",
  "channel": "beta",
  "files": {
   "NET11": {
-   "name": "Voltcore-1.6.6.5-NET11.zip",
-   "size": 8417456,
-   "sha256": "c007779b99bae2e051348013724b009066c210a9920ed0258951263edc7f8e8a"
+   "name": "Voltcore-1.6.6.6-NET11.zip",
+   "size": 8424938,
+   "sha256": "c1956f4b5bff31e55a7eb37ff0128f15b22e5510d9561d8cbf74496e1ffcb422"
   }
  },
  "history": [
+  {
+   "version": "1.6.6.6",
+   "time": "2026-12-29T13:23:53+01:00",
+   "en": [
+    "New page under Utilities: \"Discord & Twitch\" with Discord status, \"do not go idle\" and the Twitch saver",
+    "\"Discord: do not go idle\": choose how often the mouse moves, 30 seconds to 5 minutes, and how strongly",
+    "Only one of the two runs: turning on \"do not go idle\" turns the Twitch saver off, and the other way round"
+   ],
+   "de": [
+    "Neue Seite unter Werkzeuge: „Discord & Twitch“ mit Discord-Status, „nicht abwesend“ und Twitch-Sparmodus",
+    "„Discord: nicht abwesend“: Einstellen, wie oft sich die Maus bewegt, von 30 Sekunden bis 5 Minuten, und wie stark",
+    "Nur eins von beiden läuft: „nicht abwesend“ schaltet den Twitch-Sparmodus aus, und umgekehrt"
+   ]
+  },
   {
    "version": "1.6.6.5",
    "time": "2026-12-29T12:47:17+01:00",
