@@ -1,24 +1,55 @@
 {
- "version": "1.6.6.9",
+ "version": "1.6.7.2",
  "date": "2026-12-30",
- "notes": "New in 1.6.6.9:\n• New areas on the left: \"Health\" with crash detective, memory test, drives, stress test and help report, and \"My games\" with one card per game\n• \"Ready to play?\" checks temperature, connection, background programs and refresh rate in a few seconds and answers in one sentence\n• The start page says in one sentence how your PC is doing. A bell collects all notices so none get lost\n• Hide areas on the left that you never need: right-click the side bar. The search still finds everything\n• New tools: What is slowing me down?, connection check, tournament mode, space hogs, weekly review and temperature trend\n• Voltcore warns about heat and failing drives and shows new startup programs and driver changes\n• Designs: a clearer second version (V2) of the designs, the original ones stay available as V1. New: Minimalistic, also in light, and Synthwave\n• Game reports and most of the new tools open as a page inside Voltcore with a back button instead of a separate window",
+ "notes": "New in 1.6.7.2:\n• Game reports: if Voltcore closes in the middle of a game, the rescued report keeps every second. The large graph, the menu detection and the bars then work as usual\n• Large graph: \"Whole graph\" only appears once you have zoomed in\n• Game reports no longer take the name of your Windows user folder for a game",
  "channel": "beta",
  "files": {
   "NET11": {
-   "name": "Voltcore-1.6.6.9-NET11.zip",
-   "size": 8738344,
-   "sha256": "495358888bb4af68a89c977666edafa18346648e6ee3f20f45d95b51110321ef"
+   "name": "Voltcore-1.6.7.2-NET11.zip",
+   "size": 8940735,
+   "sha256": "9c25006c6df8006e213885729af0714d45267e4bbda363feaaaa08778d4fcffb"
   }
  },
  "history": [
   {
-   "version": "1.6.6.9",
-   "time": "2026-12-30T03:47:51+01:00",
+   "version": "1.6.7.2",
+   "time": "2026-12-30T05:36:17+01:00",
+   "en": [
+    "Game reports: if Voltcore closes in the middle of a game, the rescued report keeps every second. The large graph, the menu detection and the bars then work as usual",
+    "Large graph: \"Whole graph\" only appears once you have zoomed in",
+    "Game reports no longer take the name of your Windows user folder for a game"
+   ],
+   "de": [
+    "Spielberichte: Wird Voltcore mitten im Spiel beendet, behält der gerettete Bericht jede Sekunde. Großer Graph, Menü-Erkennung und Balken gehen dann wie gewohnt",
+    "Großer Graph: „Ganzer Verlauf“ erscheint erst, wenn du hineingezoomt hast",
+    "Spielberichte halten den Namen deines Windows-Benutzerordners nicht mehr für ein Spiel"
+   ]
+  },
+  {
+   "version": "1.6.7.1",
+   "time": "2026-12-30T04:47:04+01:00",
+   "en": [
+    "Game reports detect loading more reliably: Voltcore also looks at how much the game reads from the drive and how busy the graphics card is. Real stutters stay in the result",
+    "Each report says how much of the time was counted and how reliable the result is",
+    "When comparing, Voltcore tells you if resolution, FPS limit, frame generation, DLSS or driver changed",
+    "Sessions that were only the menu are recognized, and Medal is no longer recorded as a game"
+   ],
+   "de": [
+    "Spielberichte erkennen Laden zuverlässiger: Voltcore achtet zusätzlich darauf, wie viel das Spiel vom Laufwerk liest und wie viel die Grafikkarte zu tun hat. Echte Ruckler bleiben im Ergebnis",
+    "Jeder Bericht sagt, wie viel der Zeit gezählt wurde und wie zuverlässig das Ergebnis ist",
+    "Beim Vergleichen sagt Voltcore, ob sich Auflösung, FPS-Limit, Frame Generation, DLSS oder Treiber geändert haben",
+    "Sitzungen nur im Menü werden erkannt, und Medal wird nicht mehr als Spiel aufgezeichnet"
+   ]
+  },
+  {
+   "version": "1.6.7.0",
+   "time": "2026-12-30T04:32:46+01:00",
    "en": [
     "New areas on the left: \"Health\" with crash detective, memory test, drives, stress test and help report, and \"My games\" with one card per game",
     "\"Ready to play?\" checks temperature, connection, background programs and refresh rate in a few seconds and answers in one sentence",
     "The start page says in one sentence how your PC is doing. A bell collects all notices so none get lost",
-    "Hide areas on the left that you never need: right-click the side bar. The search still finds everything",
+    "Hide areas on the left that you never need: right-click the side bar. The search still finds everything. Sub-items can now be dragged into your own order too",
+    "PC check: every line and tip can be clicked and opens the matching page. \"Drives\" lists each drive separately",
     "New tools: What is slowing me down?, connection check, tournament mode, space hogs, weekly review and temperature trend",
     "Voltcore warns about heat and failing drives and shows new startup programs and driver changes",
     "Designs: a clearer second version (V2) of the designs, the original ones stay available as V1. New: Minimalistic, also in light, and Synthwave",
@@ -28,7 +59,8 @@
     "Neue Bereiche links: „Gesundheit“ mit Absturz-Detektiv, Speichertest, Laufwerken, Belastungstest und Hilfe-Bericht, und „Meine Spiele“ mit einer Karte je Spiel",
     "„Bereit zum Spielen?“ prüft in wenigen Sekunden Temperatur, Verbindung, Programme im Hintergrund und Bildwiederholrate und antwortet in einem Satz",
     "Die Startseite sagt in einem Satz, wie es dem PC geht. Eine Glocke sammelt alle Meldungen, damit keine verloren geht",
-    "Bereiche links ausblenden, die du nie brauchst: Rechtsklick in die Leiste. Die Suche findet weiterhin alles",
+    "Bereiche links ausblenden, die du nie brauchst: Rechtsklick in die Leiste. Die Suche findet weiterhin alles. Auch Unterpunkte lassen sich jetzt in die eigene Reihenfolge ziehen",
+    "PC-Check: Jede Zeile und jeder Tipp lässt sich anklicken und öffnet die passende Seite. „Laufwerke“ zeigt jedes Laufwerk einzeln",
     "Neue Werkzeuge: Was bremst gerade?, Verbindungs-Check, Turnier-Modus, Speicherfresser, Wochenrückblick und Temperatur-Trend",
     "Voltcore warnt vor Hitze und kranken Laufwerken und zeigt neue Autostarts und Treiberwechsel",
     "Designs: eine übersichtlichere zweite Fassung (V2), die bisherigen bleiben als V1 erhalten. Neu: Minimalistic, auch in Hell, und Synthwave",
@@ -659,48 +691,6 @@
     "Riskante Schalter entfernt oder sicherer gemacht",
     "Stuttometer 0.16.2 enthalten",
     "Beim Updaten schließt sich Voltcore jetzt ganz, damit die neue Version installiert werden kann"
-   ]
-  },
-  {
-   "version": "1.5",
-   "time": "2026-12-25T12:55:10+01:00",
-   "en": [
-    "Game reports: FPS, 1% lows, stutters, temperatures and play time after each game",
-    "DLSS: shows the version and preset that really run, with a live line in game",
-    "PC changes: tells you about new startup entries and new programs",
-    "Startup page also lists tasks, services, Store apps and leftovers",
-    "New Clean design, faster search, drivers page and live history",
-    "Many fixes, including a memory leak after changing the design"
-   ],
-   "de": [
-    "Spielberichte: FPS, 1 % Low, Ruckler, Temperaturen und Spielzeit nach jedem Spiel",
-    "DLSS: zeigt die Version und das Preset, die wirklich laufen, auch als Zeile im Spiel",
-    "Änderungen am PC: meldet neue Autostart-Einträge und neue Programme",
-    "Autostart zeigt auch Aufgaben, Dienste, Store-Apps und Reste",
-    "Neues Design Clean, schnellere Suche, Treiberseite und Live-Verlauf",
-    "Viele Korrekturen, darunter ein Speicherleck nach dem Designwechsel"
-   ]
-  },
-  {
-   "version": "1.2",
-   "time": "2026-12-18T21:16:01+01:00",
-   "en": [
-    "Updates inside the app",
-    "Set up PC, PC check, game profiles, history with undo",
-    "Gaming › Graphics card: power limit, clocks, fans and fan curve",
-    "Edit modes with the gear icon (CPU, GPU, overclocking)",
-    "Stuttometer: remembers the target game, start and end sound, before/after",
-    "Hardware window with display and BIOS",
-    "Edge can be removed under Apps"
-   ],
-   "de": [
-    "Updates direkt in der App",
-    "PC einrichten, PC-Check, Spielprofile, Verlauf mit Rückgängig",
-    "Gaming › Grafikkarte: Powerlimit, Takt, Lüfter und Lüfterkurve",
-    "Modi per Zahnrad bearbeiten (CPU, GPU, Übertakten)",
-    "Stuttometer: Zielspiel merken, Start-/Endton, Vorher/Nachher",
-    "Hardware-Fenster mit Bildschirm und BIOS",
-    "Edge lässt sich unter Apps entfernen"
    ]
   }
  ]

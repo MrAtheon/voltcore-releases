@@ -2,6 +2,6 @@
 
 New features first, less tested. In Voltcore: update window, update channel, Beta. You can switch back to Stable any time.
 
-Current beta: **1.6.6.9** · [Voltcore-1.6.6.9-NET11.zip](Voltcore-1.6.6.9-NET11.zip)
+Current beta: **1.6.7.2** · [Voltcore-1.6.7.2-NET11.zip](Voltcore-1.6.7.2-NET11.zip)
 
 Stable version: [main branch](https://github.com/MRAtheon/voltcore-releases/tree/main)
