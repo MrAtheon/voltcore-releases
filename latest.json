@@ -1,16 +1,28 @@
 {
- "version": "1.6.7.5",
+ "version": "1.6.7.6",
  "date": "2026-12-30",
- "notes": "New in 1.6.7.5:\n• PC check is now a list to work through: click an item, deal with it, and a button brings you back to the list. Voltcore checks again and ticks off what is done. You can also tick items off yourself\n• After a game, a short message shows play time, avg FPS and the highest GPU temperature. A click opens the report. You can turn it off in the game report settings\n• Game profiles: choose which programs close and open when a game starts. Closed ones reopen after the game\n• Quick menu with Ctrl + Alt + V: mode, sound, HDR and shutdown timer in a small window. Also in the tray menu, can be turned off in the settings",
+ "notes": "New in 1.6.7.6:\n• PC check: right-click an item to check it off. Voltcore remembers it and no longer counts it on the start and health pages. It comes back only if it gets worse, for example after a new crash. Right-click again to reopen it\n• Stress test: shows CPU usage with clock speed and RAM usage while it runs, and the average and peak afterwards",
  "channel": "beta",
  "files": {
   "NET11": {
-   "name": "Voltcore-1.6.7.5-NET11.zip",
-   "size": 8821314,
-   "sha256": "332b2233b28c51d15c07abdd7dbc46359d5b1ae6012b065d61ab94e1d87bd0a1"
+   "name": "Voltcore-1.6.7.6-NET11.zip",
+   "size": 9008809,
+   "sha256": "d3871cc07c085304680ed163ef13d40167ce854d9e5316c5f4ecb038fb4a1945"
   }
  },
  "history": [
+  {
+   "version": "1.6.7.6",
+   "time": "2026-12-30T19:12:39+01:00",
+   "en": [
+    "PC check: right-click an item to check it off. Voltcore remembers it and no longer counts it on the start and health pages. It comes back only if it gets worse, for example after a new crash. Right-click again to reopen it",
+    "Stress test: shows CPU usage with clock speed and RAM usage while it runs, and the average and peak afterwards"
+   ],
+   "de": [
+    "PC-Check: Rechtsklick auf einen Punkt hakt ihn ab. Voltcore merkt sich das und zählt ihn auf der Start- und Gesundheitsseite nicht mehr mit. Er kommt nur wieder, wenn es schlimmer wird, zum Beispiel nach einem neuen Absturz. Noch ein Rechtsklick öffnet ihn wieder",
+    "Belastungstest: zeigt während des Tests die Auslastung von CPU mit Takt und RAM, danach Durchschnitt und Höchststand"
+   ]
+  },
   {
    "version": "1.6.7.5",
    "time": "2026-12-30T18:23:25+01:00",
@@ -659,16 +671,6 @@
     "Rückgängig: Ein Knopf unten rechts nimmt die letzte Änderung zurück",
     "Verlauf: App-Updates mit alter und neuer Version, einzelne Einträge lassen sich zurücknehmen",
     "Menüs: öffnen und schließen bei schnellen Klicks besser"
-   ]
-  },
-  {
-   "version": "1.6.3",
-   "time": "2026-12-25T22:37:39+01:00",
-   "en": [
-    "Menus: a second click on the same button now closes the menu instead of opening it again"
-   ],
-   "de": [
-    "Menüs: Ein zweiter Klick auf denselben Knopf schließt das Menü, statt es neu zu öffnen"
    ]
   }
  ]
