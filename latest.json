@@ -1,16 +1,36 @@
 {
- "version": "1.6.7.2",
+ "version": "1.6.7.4",
  "date": "2026-12-30",
- "notes": "New in 1.6.7.2:\n• Game reports: if Voltcore closes in the middle of a game, the rescued report keeps every second. The large graph, the menu detection and the bars then work as usual\n• Large graph: \"Whole graph\" only appears once you have zoomed in\n• Game reports no longer take the name of your Windows user folder for a game",
+ "notes": "New in 1.6.7.4:\n• PC check: buttons and rows react to clicks again. The same applies to other windows that open as a page",
  "channel": "beta",
  "files": {
   "NET11": {
-   "name": "Voltcore-1.6.7.2-NET11.zip",
-   "size": 8940735,
-   "sha256": "9c25006c6df8006e213885729af0714d45267e4bbda363feaaaa08778d4fcffb"
+   "name": "Voltcore-1.6.7.4-NET11.zip",
+   "size": 8768971,
+   "sha256": "260d54d93f9ff3be9a70f40aa63b32f63864f0fbc38fac43930900242e9799fe"
   }
  },
  "history": [
+  {
+   "version": "1.6.7.4",
+   "time": "2026-12-30T12:26:20+01:00",
+   "en": [
+    "PC check: buttons and rows react to clicks again. The same applies to other windows that open as a page"
+   ],
+   "de": [
+    "PC-Check: Schalter und Zeilen reagieren wieder auf Klicks. Das gilt auch für andere Fenster, die als Seite aufgehen"
+   ]
+  },
+  {
+   "version": "1.6.7.3",
+   "time": "2026-12-30T12:13:52+01:00",
+   "en": [
+    "Side bar: \"Hide\" in the right-click menu is now in English, plus three rare error messages"
+   ],
+   "de": [
+    "Seitenleiste: „Ausblenden“ im Rechtsklick-Menü ist jetzt auf Englisch übersetzt, dazu drei seltene Fehlermeldungen"
+   ]
+  },
   {
    "version": "1.6.7.2",
    "time": "2026-12-30T05:36:17+01:00",
@@ -659,38 +679,6 @@
     "Meldungen unten schließen von allein, einstellbar unter Einstellungen › Darstellung",
     "Neu: Stand von Smart App Control, „Alle installieren“ für Sensor-Zusätze, mehr Rückfragen vor dem Löschen",
     "Behoben: Erkennung der GPU-Planung (HAGS), CPU-Temperatur nach der Treiberinstallation, abgeschnittene Texte und zu große Fenster"
-   ]
-  },
-  {
-   "version": "1.6.1",
-   "time": "2026-12-25T20:10:03+01:00",
-   "en": [
-    "Updating works on its own: Voltcore closes, installs the new version and starts again",
-    "Otherwise the same as 1.6"
-   ],
-   "de": [
-    "Updates laufen von allein: Voltcore schließt sich, installiert die neue Version und startet wieder",
-    "Sonst wie 1.6"
-   ]
-  },
-  {
-   "version": "1.6",
-   "time": "2026-12-25T19:48:35+01:00",
-   "en": [
-    "Many fixes after a full code review: backups, undo, cleaning, drivers and display settings",
-    "Clearer messages: Voltcore says when something did not work and why",
-    "Hotkeys react more reliably, dialogs scroll on small screens",
-    "Risky switches were removed or made safer",
-    "Stuttometer 0.16.2 included",
-    "Updating now closes Voltcore completely, so the new version can be installed"
-   ],
-   "de": [
-    "Viele Korrekturen nach einer kompletten Prüfung: Sicherungen, Rückgängig, Aufräumen, Treiber und Bildschirm",
-    "Klarere Meldungen: Voltcore sagt, wenn etwas nicht geklappt hat und warum",
-    "Tastenkürzel reagieren zuverlässiger, Fenster scrollen auf kleinen Bildschirmen",
-    "Riskante Schalter entfernt oder sicherer gemacht",
-    "Stuttometer 0.16.2 enthalten",
-    "Beim Updaten schließt sich Voltcore jetzt ganz, damit die neue Version installiert werden kann"
    ]
   }
  ]
