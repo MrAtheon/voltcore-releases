@@ -1,16 +1,60 @@
 {
- "version": "1.6.6.7",
- "date": "2026-12-29",
- "notes": "New in 1.6.6.7:\n• Twitch saver: the waiting time can now be as short as 30 seconds, 1 or 2 minutes. You find it under Utilities, Discord & Twitch, and in the saver itself\n• Twitch saver: it now starts a few seconds after the chosen time, before it took about 15 seconds longer. After you moved the mouse, the chosen time counts again too, no longer at least 5 minutes",
+ "version": "1.6.6.9",
+ "date": "2026-12-30",
+ "notes": "New in 1.6.6.9:\n• New areas on the left: \"Health\" with crash detective, memory test, drives, stress test and help report, and \"My games\" with one card per game\n• \"Ready to play?\" checks temperature, connection, background programs and refresh rate in a few seconds and answers in one sentence\n• The start page says in one sentence how your PC is doing. A bell collects all notices so none get lost\n• Hide areas on the left that you never need: right-click the side bar. The search still finds everything\n• New tools: What is slowing me down?, connection check, tournament mode, space hogs, weekly review and temperature trend\n• Voltcore warns about heat and failing drives and shows new startup programs and driver changes\n• Designs: a clearer second version (V2) of the designs, the original ones stay available as V1. New: Minimalistic, also in light, and Synthwave\n• Game reports and most of the new tools open as a page inside Voltcore with a back button instead of a separate window",
  "channel": "beta",
  "files": {
   "NET11": {
-   "name": "Voltcore-1.6.6.7-NET11.zip",
-   "size": 8426744,
-   "sha256": "a95df32fba159dbc4a311747a5e31c12b84173b9bbc2a2e078faed7239e79824"
+   "name": "Voltcore-1.6.6.9-NET11.zip",
+   "size": 8738344,
+   "sha256": "495358888bb4af68a89c977666edafa18346648e6ee3f20f45d95b51110321ef"
   }
  },
  "history": [
+  {
+   "version": "1.6.6.9",
+   "time": "2026-12-30T03:47:51+01:00",
+   "en": [
+    "New areas on the left: \"Health\" with crash detective, memory test, drives, stress test and help report, and \"My games\" with one card per game",
+    "\"Ready to play?\" checks temperature, connection, background programs and refresh rate in a few seconds and answers in one sentence",
+    "The start page says in one sentence how your PC is doing. A bell collects all notices so none get lost",
+    "Hide areas on the left that you never need: right-click the side bar. The search still finds everything",
+    "New tools: What is slowing me down?, connection check, tournament mode, space hogs, weekly review and temperature trend",
+    "Voltcore warns about heat and failing drives and shows new startup programs and driver changes",
+    "Designs: a clearer second version (V2) of the designs, the original ones stay available as V1. New: Minimalistic, also in light, and Synthwave",
+    "Game reports and most of the new tools open as a page inside Voltcore with a back button instead of a separate window"
+   ],
+   "de": [
+    "Neue Bereiche links: „Gesundheit“ mit Absturz-Detektiv, Speichertest, Laufwerken, Belastungstest und Hilfe-Bericht, und „Meine Spiele“ mit einer Karte je Spiel",
+    "„Bereit zum Spielen?“ prüft in wenigen Sekunden Temperatur, Verbindung, Programme im Hintergrund und Bildwiederholrate und antwortet in einem Satz",
+    "Die Startseite sagt in einem Satz, wie es dem PC geht. Eine Glocke sammelt alle Meldungen, damit keine verloren geht",
+    "Bereiche links ausblenden, die du nie brauchst: Rechtsklick in die Leiste. Die Suche findet weiterhin alles",
+    "Neue Werkzeuge: Was bremst gerade?, Verbindungs-Check, Turnier-Modus, Speicherfresser, Wochenrückblick und Temperatur-Trend",
+    "Voltcore warnt vor Hitze und kranken Laufwerken und zeigt neue Autostarts und Treiberwechsel",
+    "Designs: eine übersichtlichere zweite Fassung (V2), die bisherigen bleiben als V1 erhalten. Neu: Minimalistic, auch in Hell, und Synthwave",
+    "Spielberichte und die meisten neuen Werkzeuge öffnen sich als Seite in Voltcore mit Zurück-Knopf statt als eigenes Fenster"
+   ]
+  },
+  {
+   "version": "1.6.6.8",
+   "time": "2026-12-30T02:04:41+01:00",
+   "en": [
+    "New page under Utilities: \"Discord & Twitch\" with Discord status, \"do not go idle\" and the Twitch saver",
+    "New: \"Discord: do not go idle\" moves the mouse a little while you are away. Choose how often and how strongly. No clicks, never in games, off by default",
+    "Twitch saver: the waiting time can now be as short as 30 seconds",
+    "Twitch saver: if the stream stops after a raid while the screen is off, Voltcore turns the screen on, reloads the page and turns it off again once the stream plays",
+    "Twitch saver: \"only dim\" is the safer choice, the page then stays visible for the browser. A test under Drops shows what works on your PC",
+    "Only one of the two runs: \"do not go idle\" turns the Twitch saver off, and the other way round"
+   ],
+   "de": [
+    "Neue Seite unter Werkzeuge: „Discord & Twitch“ mit Discord-Status, „nicht abwesend“ und Twitch-Sparmodus",
+    "Neu: „Discord: nicht abwesend“ bewegt die Maus ein wenig, wenn du weg bist. Einstellbar, wie oft und wie stark. Keine Klicks, nie im Spiel, ab Werk aus",
+    "Twitch-Sparmodus: Die Wartezeit geht jetzt bis auf 30 Sekunden herunter",
+    "Twitch-Sparmodus: Bleibt der Stream nach einem Raid bei dunklem Bildschirm stehen, macht Voltcore den Bildschirm an, lädt die Seite neu und macht ihn wieder aus, sobald der Stream läuft",
+    "Twitch-Sparmodus: „nur dunkel“ ist die sicherere Wahl, die Seite bleibt dann für den Browser sichtbar. Ein Test unter Drops zeigt, was auf deinem PC geht",
+    "Nur eins von beiden läuft: „nicht abwesend“ schaltet den Twitch-Sparmodus aus, und umgekehrt"
+   ]
+  },
   {
    "version": "1.6.6.7",
    "time": "2026-12-29T20:34:06+01:00",
