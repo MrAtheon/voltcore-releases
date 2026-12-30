@@ -1,16 +1,32 @@
 {
- "version": "1.6.7.4",
+ "version": "1.6.7.5",
  "date": "2026-12-30",
- "notes": "New in 1.6.7.4:\n• PC check: buttons and rows react to clicks again. The same applies to other windows that open as a page",
+ "notes": "New in 1.6.7.5:\n• PC check is now a list to work through: click an item, deal with it, and a button brings you back to the list. Voltcore checks again and ticks off what is done. You can also tick items off yourself\n• After a game, a short message shows play time, avg FPS and the highest GPU temperature. A click opens the report. You can turn it off in the game report settings\n• Game profiles: choose which programs close and open when a game starts. Closed ones reopen after the game\n• Quick menu with Ctrl + Alt + V: mode, sound, HDR and shutdown timer in a small window. Also in the tray menu, can be turned off in the settings",
  "channel": "beta",
  "files": {
   "NET11": {
-   "name": "Voltcore-1.6.7.4-NET11.zip",
-   "size": 8768971,
-   "sha256": "260d54d93f9ff3be9a70f40aa63b32f63864f0fbc38fac43930900242e9799fe"
+   "name": "Voltcore-1.6.7.5-NET11.zip",
+   "size": 8821314,
+   "sha256": "332b2233b28c51d15c07abdd7dbc46359d5b1ae6012b065d61ab94e1d87bd0a1"
   }
  },
  "history": [
+  {
+   "version": "1.6.7.5",
+   "time": "2026-12-30T18:23:25+01:00",
+   "en": [
+    "PC check is now a list to work through: click an item, deal with it, and a button brings you back to the list. Voltcore checks again and ticks off what is done. You can also tick items off yourself",
+    "After a game, a short message shows play time, avg FPS and the highest GPU temperature. A click opens the report. You can turn it off in the game report settings",
+    "Game profiles: choose which programs close and open when a game starts. Closed ones reopen after the game",
+    "Quick menu with Ctrl + Alt + V: mode, sound, HDR and shutdown timer in a small window. Also in the tray menu, can be turned off in the settings"
+   ],
+   "de": [
+    "PC-Check ist jetzt eine Liste zum Abhaken: Punkt anklicken, erledigen, und ein Knopf bringt dich zurück zur Liste. Voltcore prüft neu und hakt ab, was erledigt ist. Du kannst Punkte auch selbst abhaken",
+    "Nach dem Spiel zeigt eine kurze Meldung Spielzeit, Ø FPS und die höchste GPU-Temperatur. Ein Klick öffnet den Bericht. Abschalten kannst du sie in den Einstellungen der Spielberichte",
+    "Spielprofile: Du legst fest, welche Programme beim Spielstart zugehen und welche aufgehen. Geschlossene öffnet Voltcore nach dem Spiel wieder",
+    "Schnellmenü mit Strg + Alt + V: Modus, Ton, HDR und Shutdown-Timer in einem kleinen Fenster. Auch im Tray-Menü, abschaltbar in den Einstellungen"
+   ]
+  },
   {
    "version": "1.6.7.4",
    "time": "2026-12-30T12:26:20+01:00",
@@ -653,32 +669,6 @@
    ],
    "de": [
     "Menüs: Ein zweiter Klick auf denselben Knopf schließt das Menü, statt es neu zu öffnen"
-   ]
-  },
-  {
-   "version": "1.6.2",
-   "time": "2026-12-25T22:12:42+01:00",
-   "en": [
-    "Installed apps are detected directly from Windows, much faster and more complete. Windows apps are detected automatically",
-    "Spotify added to the app list",
-    "NVIDIA drivers show the same version as the NVIDIA app, with the right date. The real graphics card comes first",
-    "Every option now explains what it does, its benefit and its downside. Click a row for more",
-    "Tidier pages: one toolbar per list, rarely used functions are under \"More …\"",
-    "The window content now scales live while you resize it",
-    "Messages at the bottom close by themselves, adjustable in Settings › Appearance",
-    "New: Smart App Control status, \"Install all\" for sensor add-ons, more confirmations before deleting",
-    "Fixed: GPU scheduling (HAGS) detection, CPU temperature after installing the sensor driver, cut-off texts and oversized windows"
-   ],
-   "de": [
-    "Installierte Programme werden direkt aus Windows erkannt, viel schneller und vollständiger. Windows-Apps automatisch",
-    "Spotify in der App-Liste",
-    "NVIDIA-Treiber mit derselben Version wie in der NVIDIA App und richtigem Datum. Die echte Grafikkarte steht vorn",
-    "Jede Option erklärt, was sie macht, was sie bringt und welchen Nachteil sie hat. Klick auf die Zeile zeigt mehr",
-    "Aufgeräumte Seiten: eine Leiste je Liste, Seltenes unter „Mehr …“",
-    "Der Fensterinhalt wächst beim Ziehen live mit",
-    "Meldungen unten schließen von allein, einstellbar unter Einstellungen › Darstellung",
-    "Neu: Stand von Smart App Control, „Alle installieren“ für Sensor-Zusätze, mehr Rückfragen vor dem Löschen",
-    "Behoben: Erkennung der GPU-Planung (HAGS), CPU-Temperatur nach der Treiberinstallation, abgeschnittene Texte und zu große Fenster"
    ]
   }
  ]
