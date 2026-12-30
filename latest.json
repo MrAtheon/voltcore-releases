@@ -1,16 +1,80 @@
 {
- "version": "1.6.6.4",
- "date": "2026-12-28",
- "notes": "New in 1.6.6.4:\n• New: Twitch saver for Drops, now for everyone. If only a Twitch stream is running and nobody is at the PC, Voltcore lowers the power use and turns the screen off, the stream keeps playing. Any key or mouse movement brings everything back\n• Twitch saver: resumes a paused stream, reloads the page if the player crashes, tells you if the stream stops and reminds you to claim. It fakes no input and claims nothing for you\n• Off by default: Settings, Modes, Twitch saver. Whether your Drop counts with the screen off is shown by your progress on Twitch\n• Fixed: after the PC had been asleep, Voltcore thought nobody was there, and Smart Auto could switch to idle too early\n• Game Report: long loading screens with low FPS no longer count as play, and lost frame data is pointed out\n• Live history: gaps after sleep, a correct average, a clearer axis and less work while a game runs in front",
+ "version": "1.6.6.8",
+ "date": "2026-12-30",
+ "notes": "New in 1.6.6.8:\n• New page under Utilities: \"Discord & Twitch\" with Discord status, \"do not go idle\" and the Twitch saver\n• New: \"Discord: do not go idle\" moves the mouse a little while you are away. Choose how often and how strongly. No clicks, never in games, off by default\n• Twitch saver: the waiting time can now be as short as 30 seconds\n• Twitch saver: if the stream stops after a raid while the screen is off, Voltcore turns the screen on, reloads the page and turns it off again once the stream plays\n• Twitch saver: \"only dim\" is the safer choice, the page then stays visible for the browser. A test under Drops shows what works on your PC\n• Only one of the two runs: \"do not go idle\" turns the Twitch saver off, and the other way round",
  "channel": "stable",
  "files": {
   "NET11": {
-   "name": "Voltcore-1.6.6.4-NET11.zip",
-   "size": 7870747,
-   "sha256": "952890f5dea8f75b470f2266870ff34ff28d19c3a0ed9a4e9c60128b00c878b8"
+   "name": "Voltcore-1.6.6.8-NET11.zip",
+   "size": 7894535,
+   "sha256": "e97c48f50115cca26db6316ed4c395f4f3b84819976a3e816dc123d852a12cf7"
   }
  },
  "history": [
+  {
+   "version": "1.6.6.8",
+   "time": "2026-12-30T02:04:41+01:00",
+   "en": [
+    "New page under Utilities: \"Discord & Twitch\" with Discord status, \"do not go idle\" and the Twitch saver",
+    "New: \"Discord: do not go idle\" moves the mouse a little while you are away. Choose how often and how strongly. No clicks, never in games, off by default",
+    "Twitch saver: the waiting time can now be as short as 30 seconds",
+    "Twitch saver: if the stream stops after a raid while the screen is off, Voltcore turns the screen on, reloads the page and turns it off again once the stream plays",
+    "Twitch saver: \"only dim\" is the safer choice, the page then stays visible for the browser. A test under Drops shows what works on your PC",
+    "Only one of the two runs: \"do not go idle\" turns the Twitch saver off, and the other way round"
+   ],
+   "de": [
+    "Neue Seite unter Werkzeuge: „Discord & Twitch“ mit Discord-Status, „nicht abwesend“ und Twitch-Sparmodus",
+    "Neu: „Discord: nicht abwesend“ bewegt die Maus ein wenig, wenn du weg bist. Einstellbar, wie oft und wie stark. Keine Klicks, nie im Spiel, ab Werk aus",
+    "Twitch-Sparmodus: Die Wartezeit geht jetzt bis auf 30 Sekunden herunter",
+    "Twitch-Sparmodus: Bleibt der Stream nach einem Raid bei dunklem Bildschirm stehen, macht Voltcore den Bildschirm an, lädt die Seite neu und macht ihn wieder aus, sobald der Stream läuft",
+    "Twitch-Sparmodus: „nur dunkel“ ist die sicherere Wahl, die Seite bleibt dann für den Browser sichtbar. Ein Test unter Drops zeigt, was auf deinem PC geht",
+    "Nur eins von beiden läuft: „nicht abwesend“ schaltet den Twitch-Sparmodus aus, und umgekehrt"
+   ]
+  },
+  {
+   "version": "1.6.6.7",
+   "time": "2026-12-29T20:34:06+01:00",
+   "en": [
+    "Twitch saver: the waiting time can now be as short as 30 seconds, 1 or 2 minutes. You find it under Utilities, Discord & Twitch, and in the saver itself",
+    "Twitch saver: it now starts a few seconds after the chosen time, before it took about 15 seconds longer. After you moved the mouse, the chosen time counts again too, no longer at least 5 minutes"
+   ],
+   "de": [
+    "Twitch-Sparmodus: Die Wartezeit geht jetzt bis auf 30 Sekunden, 1 oder 2 Minuten herunter. Zu finden unter Werkzeuge, Discord & Twitch, und im Sparmodus selbst",
+    "Twitch-Sparmodus: startet jetzt wenige Sekunden nach der gewählten Zeit, vorher dauerte es etwa 15 Sekunden länger. Auch nach einer Mausbewegung gilt wieder deine Zeit, nicht mehr mindestens 5 Minuten"
+   ]
+  },
+  {
+   "version": "1.6.6.6",
+   "time": "2026-12-29T13:23:53+01:00",
+   "en": [
+    "New page under Utilities: \"Discord & Twitch\" with Discord status, \"do not go idle\" and the Twitch saver",
+    "\"Discord: do not go idle\": choose how often the mouse moves, 30 seconds to 5 minutes, and how strongly",
+    "Only one of the two runs: turning on \"do not go idle\" turns the Twitch saver off, and the other way round"
+   ],
+   "de": [
+    "Neue Seite unter Werkzeuge: „Discord & Twitch“ mit Discord-Status, „nicht abwesend“ und Twitch-Sparmodus",
+    "„Discord: nicht abwesend“: Einstellen, wie oft sich die Maus bewegt, von 30 Sekunden bis 5 Minuten, und wie stark",
+    "Nur eins von beiden läuft: „nicht abwesend“ schaltet den Twitch-Sparmodus aus, und umgekehrt"
+   ]
+  },
+  {
+   "version": "1.6.6.5",
+   "time": "2026-12-29T12:47:17+01:00",
+   "en": [
+    "Beta: if the stream stops after a raid while the screen is off, the Twitch saver now turns the screen on, reloads the page, waits until the stream really plays and turns the screen off again",
+    "Beta: if a laptop does not let the screen turn on, Voltcore switches to \"only dim\" for the next run. The page then stays visible for the browser",
+    "Beta: new test under Drops, \"Test reload\", \"With the screen off\". It shows in one minute what works on your PC",
+    "Beta: the log reports a channel change once, no longer on every reload",
+    "Beta: new under Utilities, \"Discord: do not go idle\". While you are away, the mouse moves a few pixels every 2 to 4 minutes. No clicks, never in games or in the Twitch saver. Off by default"
+   ],
+   "de": [
+    "Beta: Bleibt der Stream nach einem Raid bei dunklem Bildschirm stehen, macht der Twitch-Sparmodus den Bildschirm an, lädt die Seite neu, wartet, bis der Stream wirklich läuft, und macht ihn wieder aus",
+    "Beta: Lässt ein Laptop das Einschalten nicht zu, nimmt Voltcore ab dem nächsten Lauf „nur dunkel“. Für den Browser bleibt die Seite dann sichtbar",
+    "Beta: neuer Test unter Drops, „Neu laden testen“, „Mit dunklem Bildschirm“. Er zeigt in einer Minute, was auf deinem PC geht",
+    "Beta: Das Protokoll meldet einen Kanalwechsel nur noch einmal, nicht mehr bei jedem Neuladen",
+    "Beta: neu unter Werkzeuge, „Discord: nicht abwesend“. Bist du weg, bewegt sich die Maus alle 2 bis 4 Minuten ein paar Pixel. Keine Klicks, nie im Spiel oder im Twitch-Sparmodus. Ab Werk aus"
+   ]
+  },
   {
    "version": "1.6.6.4",
    "time": "2026-12-28T16:03:34+01:00",
