@@ -1,16 +1,32 @@
 {
- "version": "1.6.7.8",
+ "version": "1.6.7.9",
  "date": "2027-01-01",
- "notes": "New in 1.6.7.8:\n• Drivers: if Windows cannot deliver the list, Voltcore says so and offers \"Try again\" instead of showing 0 drivers\n• Explanation cards no longer cover switches and buttons, and they also open with the keyboard\n• Apps: a missing WinGet is explained in one clear sentence\n• Design: accent colors can be chosen with the keyboard. Small fixes to the graphics card page, timer, side bar and Stuttometer",
+ "notes": "New in 1.6.7.9:\n• What could not be read no longer counts as fine: drives, \"Ready to play\", startup programs, developer tools and Windows apps now say so\n• Search also finds the terms explained in the help. The back arrow names where it leads, and Esc first closes the open view\n• Result windows have a \"Copy\" button, and deleting all notices asks first\n• Screen readers can read sliders, menus, tabs and game tiles",
  "channel": "beta",
  "files": {
   "NET11": {
-   "name": "Voltcore-1.6.7.8-NET11.zip",
-   "size": 9038958,
-   "sha256": "135c476109d327ea978ea8d7c1da238f1b13a8b51235ae902bda6e3cb6a46dd3"
+   "name": "Voltcore-1.6.7.9-NET11.zip",
+   "size": 9052571,
+   "sha256": "0a95dbecc458ecd4fb4d122eea335c0ce48e5a51df0f61931fb57f6d0ea3b11e"
   }
  },
  "history": [
+  {
+   "version": "1.6.7.9",
+   "time": "2027-01-01T14:31:33+01:00",
+   "en": [
+    "What could not be read no longer counts as fine: drives, \"Ready to play\", startup programs, developer tools and Windows apps now say so",
+    "Search also finds the terms explained in the help. The back arrow names where it leads, and Esc first closes the open view",
+    "Result windows have a \"Copy\" button, and deleting all notices asks first",
+    "Screen readers can read sliders, menus, tabs and game tiles"
+   ],
+   "de": [
+    "Was sich nicht lesen ließ, gilt nicht mehr als gut: Laufwerke, „Bereit zum Spielen“, Autostart, Entwicklung und Windows-Apps sagen das jetzt",
+    "Die Suche findet auch die Begriffe aus der Hilfe. Der Zurück-Pfeil nennt sein Ziel, und Esc schließt zuerst die offene Ansicht",
+    "Ergebnisfenster haben einen Knopf „Kopieren“, und vor dem Löschen aller Meldungen kommt eine Rückfrage",
+    "Sprachausgaben lesen Regler, Menüs, Reiter und Spielkacheln vor"
+   ]
+  },
   {
    "version": "1.6.7.8",
    "time": "2027-01-01T13:55:36+01:00",
@@ -653,20 +669,6 @@
    ],
    "de": [
     "Knöpfe nur mit Symbol (wie das Auge oben rechts) zeigen es genau in der Mitte"
-   ]
-  },
-  {
-   "version": "1.6.5.1",
-   "time": "2026-12-26T00:46:33+01:00",
-   "en": [
-    "Start page: buttons close up and fill the row when you hide some, so there are no gaps",
-    "Start page: the hide button is now the eye icon at the top right",
-    "Hide menu: \"Show all\" / \"Hide all\" for every group"
-   ],
-   "de": [
-    "Startseite: Knöpfe rücken zusammen, wenn du welche ausblendest, ohne Lücken",
-    "Startseite: Ausblenden sitzt jetzt als Auge oben rechts",
-    "Ausblenden-Menü: „Alle zeigen“ und „Alle ausblenden“ je Gruppe"
    ]
   }
  ]
