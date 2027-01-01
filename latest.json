@@ -1,16 +1,32 @@
 {
- "version": "1.6.7.7",
+ "version": "1.6.7.8",
  "date": "2027-01-01",
- "notes": "New in 1.6.7.7:\n• PC check: a check that fails now says so. Before, it was left out and the PC could look fine although not everything was checked\n• Setup: on/off choices now have a box. \"Change nothing\" also leaves location and preinstalled apps alone unless you tick them yourself\n• Setup: the explanation cards also open with Tab and the arrow keys, and laptops are preselected\n• Screen readers such as Narrator and NVDA can read and operate buttons, switches, lists and the side bar",
+ "notes": "New in 1.6.7.8:\n• Drivers: if Windows cannot deliver the list, Voltcore says so and offers \"Try again\" instead of showing 0 drivers\n• Explanation cards no longer cover switches and buttons, and they also open with the keyboard\n• Apps: a missing WinGet is explained in one clear sentence\n• Design: accent colors can be chosen with the keyboard. Small fixes to the graphics card page, timer, side bar and Stuttometer",
  "channel": "beta",
  "files": {
   "NET11": {
-   "name": "Voltcore-1.6.7.7-NET11.zip",
-   "size": 9027167,
-   "sha256": "86985be06bd0c07ac4c8c3bd7d5ea4da8a9db9718e8ee31bfe41b4d497999456"
+   "name": "Voltcore-1.6.7.8-NET11.zip",
+   "size": 9038958,
+   "sha256": "135c476109d327ea978ea8d7c1da238f1b13a8b51235ae902bda6e3cb6a46dd3"
   }
  },
  "history": [
+  {
+   "version": "1.6.7.8",
+   "time": "2027-01-01T13:55:36+01:00",
+   "en": [
+    "Drivers: if Windows cannot deliver the list, Voltcore says so and offers \"Try again\" instead of showing 0 drivers",
+    "Explanation cards no longer cover switches and buttons, and they also open with the keyboard",
+    "Apps: a missing WinGet is explained in one clear sentence",
+    "Design: accent colors can be chosen with the keyboard. Small fixes to the graphics card page, timer, side bar and Stuttometer"
+   ],
+   "de": [
+    "Treiber: Kann Windows die Liste nicht liefern, sagt Voltcore das und bietet „Erneut versuchen“ an, statt 0 Treiber zu zeigen",
+    "Erklärkarten verdecken keine Schalter und Knöpfe mehr und öffnen sich auch mit der Tastatur",
+    "Apps: Fehlt WinGet, steht das jetzt als klarer Satz da",
+    "Design: Akzentfarben lassen sich mit der Tastatur wählen. Kleine Korrekturen bei Grafikkarte, Timer, Seitenleiste und Stuttometer"
+   ]
+  },
   {
    "version": "1.6.7.7",
    "time": "2027-01-01T02:18:08+01:00",
@@ -651,24 +667,6 @@
     "Startseite: Knöpfe rücken zusammen, wenn du welche ausblendest, ohne Lücken",
     "Startseite: Ausblenden sitzt jetzt als Auge oben rechts",
     "Ausblenden-Menü: „Alle zeigen“ und „Alle ausblenden“ je Gruppe"
-   ]
-  },
-  {
-   "version": "1.6.5",
-   "time": "2026-12-26T00:18:54+01:00",
-   "en": [
-    "Start page: \"Hide …\" now lists every button, tile and field on its own",
-    "Start page: PC details at the top right hide and show right away (did not work in 1.6.4)",
-    "Start page: all buttons share the same look",
-    "Explanations: hover over single switches to see what they do, benefit, downside and when to use them",
-    "Lists: new \"When to use\" line, and many WinUtil options show the exact changes when you click the row"
-   ],
-   "de": [
-    "Startseite: „Ausblenden …“ listet jeden Knopf, jede Kachel und jedes Feld einzeln",
-    "Startseite: PC-Angaben oben rechts verschwinden und erscheinen sofort (ging in 1.6.4 nicht)",
-    "Startseite: alle Knöpfe sehen gleich aus",
-    "Erklärungen: Zeig auf einen Schalter und sieh Wirkung, Nutzen, Nachteil und wann er sinnvoll ist",
-    "Listen: neue Zeile „Wann sinnvoll“, viele WinUtil-Optionen zeigen beim Klick die genauen Änderungen"
    ]
   }
  ]
