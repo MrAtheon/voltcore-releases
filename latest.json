@@ -1,16 +1,32 @@
 {
- "version": "1.6.7.6",
- "date": "2026-12-30",
- "notes": "New in 1.6.7.6:\n• PC check: right-click an item to check it off. Voltcore remembers it and no longer counts it on the start and health pages. It comes back only if it gets worse, for example after a new crash. Right-click again to reopen it\n• Stress test: shows CPU usage with clock speed and RAM usage while it runs, and the average and peak afterwards",
+ "version": "1.6.7.7",
+ "date": "2027-01-01",
+ "notes": "New in 1.6.7.7:\n• PC check: a check that fails now says so. Before, it was left out and the PC could look fine although not everything was checked\n• Setup: on/off choices now have a box. \"Change nothing\" also leaves location and preinstalled apps alone unless you tick them yourself\n• Setup: the explanation cards also open with Tab and the arrow keys, and laptops are preselected\n• Screen readers such as Narrator and NVDA can read and operate buttons, switches, lists and the side bar",
  "channel": "beta",
  "files": {
   "NET11": {
-   "name": "Voltcore-1.6.7.6-NET11.zip",
-   "size": 9008809,
-   "sha256": "d3871cc07c085304680ed163ef13d40167ce854d9e5316c5f4ecb038fb4a1945"
+   "name": "Voltcore-1.6.7.7-NET11.zip",
+   "size": 9027167,
+   "sha256": "86985be06bd0c07ac4c8c3bd7d5ea4da8a9db9718e8ee31bfe41b4d497999456"
   }
  },
  "history": [
+  {
+   "version": "1.6.7.7",
+   "time": "2027-01-01T02:18:08+01:00",
+   "en": [
+    "PC check: a check that fails now says so. Before, it was left out and the PC could look fine although not everything was checked",
+    "Setup: on/off choices now have a box. \"Change nothing\" also leaves location and preinstalled apps alone unless you tick them yourself",
+    "Setup: the explanation cards also open with Tab and the arrow keys, and laptops are preselected",
+    "Screen readers such as Narrator and NVDA can read and operate buttons, switches, lists and the side bar"
+   ],
+   "de": [
+    "PC-Check: Schlägt eine Prüfung fehl, steht das jetzt da. Vorher fehlte sie einfach und der PC konnte in Ordnung wirken, obwohl nicht alles geprüft war",
+    "Einrichtung: An/Aus-Punkte haben jetzt ein Kästchen. „Nichts ändern“ lässt auch Standort und vorinstallierte Apps in Ruhe, außer du hakst sie selbst an",
+    "Einrichtung: Die Erklärkarten öffnen sich auch mit Tab und Pfeiltasten, Laptops sind vorausgewählt",
+    "Sprachausgaben wie Narrator und NVDA können Knöpfe, Schalter, Listen und die Seitenleiste vorlesen und bedienen"
+   ]
+  },
   {
    "version": "1.6.7.6",
    "time": "2026-12-30T19:12:39+01:00",
@@ -653,24 +669,6 @@
     "Startseite: alle Knöpfe sehen gleich aus",
     "Erklärungen: Zeig auf einen Schalter und sieh Wirkung, Nutzen, Nachteil und wann er sinnvoll ist",
     "Listen: neue Zeile „Wann sinnvoll“, viele WinUtil-Optionen zeigen beim Klick die genauen Änderungen"
-   ]
-  },
-  {
-   "version": "1.6.4",
-   "time": "2026-12-25T23:42:23+01:00",
-   "en": [
-    "Start page: all buttons share one size and one spacing, and the new \"Hide …\" button lets you hide parts of the page or everything",
-    "Apps: tiles show the installed and the new version, with \"Update all\" and a filter for apps with updates",
-    "Undo: a button at the bottom right takes back your last setting change",
-    "History: app updates are listed with old and new version, and single entries can be undone",
-    "Menus: improved opening and closing with fast clicks"
-   ],
-   "de": [
-    "Startseite: alle Knöpfe gleich groß mit gleichem Abstand, „Ausblenden …“ versteckt Teile der Seite oder alles",
-    "Apps: Kacheln zeigen installierte und neue Version, dazu „Alle aktualisieren“ und ein Filter für Apps mit Updates",
-    "Rückgängig: Ein Knopf unten rechts nimmt die letzte Änderung zurück",
-    "Verlauf: App-Updates mit alter und neuer Version, einzelne Einträge lassen sich zurücknehmen",
-    "Menüs: öffnen und schließen bei schnellen Klicks besser"
    ]
   }
  ]
