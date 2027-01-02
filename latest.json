@@ -1,16 +1,28 @@
 {
- "version": "1.6.7.9",
- "date": "2027-01-01",
- "notes": "New in 1.6.7.9:\n• What could not be read no longer counts as fine: drives, \"Ready to play\", startup programs, developer tools and Windows apps now say so\n• Search also finds the terms explained in the help. The back arrow names where it leads, and Esc first closes the open view\n• Result windows have a \"Copy\" button, and deleting all notices asks first\n• Screen readers can read sliders, menus, tabs and game tiles",
+ "version": "1.6.8.0",
+ "date": "2027-01-02",
+ "notes": "New in 1.6.8.0:\n• \"Discord: do not go idle\" can press Num Lock with every mouse movement, twice, so your number pad stays as it was\n• It can be turned off under Tools, Discord & Twitch. Never while a game is running",
  "channel": "beta",
  "files": {
   "NET11": {
-   "name": "Voltcore-1.6.7.9-NET11.zip",
-   "size": 9052571,
-   "sha256": "0a95dbecc458ecd4fb4d122eea335c0ce48e5a51df0f61931fb57f6d0ea3b11e"
+   "name": "Voltcore-1.6.8.0-NET11.zip",
+   "size": 9055269,
+   "sha256": "2abfb3adb0129607a873749e37878e1eb18eab774129a264b158dc74b4029612"
   }
  },
  "history": [
+  {
+   "version": "1.6.8.0",
+   "time": "2027-01-02T00:30:41+01:00",
+   "en": [
+    "\"Discord: do not go idle\" can press Num Lock with every mouse movement, twice, so your number pad stays as it was",
+    "It can be turned off under Tools, Discord & Twitch. Never while a game is running"
+   ],
+   "de": [
+    "„Discord: nicht abwesend“ drückt bei jeder Mausbewegung auch die Num-Taste, zweimal, damit der Ziffernblock bleibt, wie er war",
+    "Abschaltbar unter Werkzeuge, Discord & Twitch. Nie, solange ein Spiel läuft"
+   ]
+  },
   {
    "version": "1.6.7.9",
    "time": "2027-01-01T14:31:33+01:00",
@@ -659,16 +671,6 @@
    ],
    "de": [
     "Erklärungskarten folgen der Maus ruhig und flackern nicht mehr"
-   ]
-  },
-  {
-   "version": "1.6.5.2",
-   "time": "2026-12-26T00:53:33+01:00",
-   "en": [
-    "Buttons with only an icon (such as the eye at the top right) now show it exactly in the middle"
-   ],
-   "de": [
-    "Knöpfe nur mit Symbol (wie das Auge oben rechts) zeigen es genau in der Mitte"
    ]
   }
  ]
